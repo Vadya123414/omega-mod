@@ -1567,11 +1567,11 @@
 
 		available_if_capitulated = yes
 
+		allow_branch = {
+			NOT = {has_country_flag = VUP_Hist_version}
+		}
+
 		available = {
-			OR = {
-				date > 1939.8.15
-				NOT = {has_country_flag = VUP_Hist_version}
-			}
 			NOT = { has_idea = FRA_disjointed_government }
 		}
 		search_filters = { FOCUS_FILTER_RESEARCH }

@@ -2376,7 +2376,7 @@ focus_tree = {
 			has_resources_in_collection = {
 				collection = collection:country_and_all_subjects
 				resource = chromium
-				amount > 59 #This needs to correspond to the Bypass values in the previous focuses
+				amount > 29 #This needs to correspond to the Bypass values in the previous focuses
 				extracted = yes
 			}
 			has_resources_in_collection = {
@@ -9622,6 +9622,10 @@ focus_tree = {
 			}
 		}
 
+		allow_branch = {
+			NOT = {has_country_flag = VUP_Hist_version}
+		}
+
 		ai_will_do = {
 			factor = 10
 			modifier = {
@@ -9657,11 +9661,11 @@ focus_tree = {
 		icon = GFX_focus_GER_fate_of_czechoslovakia
 		alternate_icon = GFX_focus_GER_fate_of_czechoslovakia_historical
 
-		prerequisite = { focus = GER_first_vienna_award }
+		prerequisite = { focus = GER_demand_sudetenland }
 
 		x = 0
 		y = 1
-		relative_position_id = GER_first_vienna_award
+		relative_position_id = GER_demand_sudetenland
 		cost = 10
 
 		ai_will_do = {
@@ -9861,7 +9865,7 @@ focus_tree = {
 			}
 		}
 		offset = {
-			x = 1
+			x = 2
 			y = 0
 			trigger = {
 				has_game_rule = {
@@ -10639,7 +10643,7 @@ focus_tree = {
 		cost = 5
 		offset = {
 			x = 0
-			y = -2
+			y = -1
 			trigger = {
 				has_game_rule = {
 					rule = obsolete_focus_branches_visibility
@@ -11431,6 +11435,7 @@ focus_tree = {
 					has_country_flag = VUP_Hist_version
 				}
 				hidden_effect = {
+					add_named_threat = { threat = 40 name = GER_demand_memel_threat }
 					28 = {
 						add_dynamic_modifier = {
 							modifier = Kefir_delat_plaki_plaki
@@ -11827,6 +11832,7 @@ focus_tree = {
 					ENG = {add_to_faction = LUX}
 					ENG = {add_to_faction = BEL}
 				}
+				add_ideas = GER_luftwaffe_war_fra
 			}
 			#limit wargoals to when it makes sense to give them. No faction, war or non exist
 			if = { 
@@ -12023,8 +12029,21 @@ focus_tree = {
 					has_country_flag = VUP_Hist_version
 				}
 				hidden_effect = {
+					declare_war_on = {
+						target = NOR
+						type = annex_everything
+					}
 					ENG = {add_to_faction = NOR}
+					
 				}
+				NOR = {
+						every_controlled_state = {
+							limit = {
+								is_core_of = NOR
+							}
+							set_state_controller_to = GER 
+						}
+					}
 			}
 			if = {
 				limit = {
@@ -12042,7 +12061,10 @@ focus_tree = {
 
 			if = {
 				limit = {
-					NOT = { NOR = { is_in_faction_with = GER } }
+					NOT = {
+						NOR = { is_in_faction_with = GER }
+						has_country_flag = VUP_Hist_version
+					}
 					country_exists = NOR					
 				} 
 				create_wargoal = {
@@ -12243,7 +12265,7 @@ focus_tree = {
 
 		cancel_if_invalid = yes
 		offset = {
-			x = -2
+			x = -3
 			y = -1
 			trigger = {
 				has_game_rule = {
@@ -12635,6 +12657,10 @@ focus_tree = {
 					exists = no
 				}
 			}
+		}
+
+		allow_branch = {
+			NOT = {has_country_flag = VUP_Hist_version}
 		}
 
 		search_filters = {}
@@ -14354,10 +14380,6 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			add_victory_points = {
-				province = 6693
-				value = 1
-			}
 			52 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -14376,7 +14398,7 @@ focus_tree = {
 		icon = GFX_focus_GER_fate_of_yugoslavia
 		prerequisite = { focus = GER_war_with_france }
 
-		x = 0
+		x = -1
 		y = 1
 		relative_position_id = GER_war_with_france
 		cost = 4
@@ -14396,10 +14418,10 @@ focus_tree = {
 				type = annex_everything
 				target = YUG
 			}
-			ITA = {
-				add_offsite_building = { type = industrial_complex level = -25 }
-        		add_offsite_building = { type = arms_factory level = -7 }
-			}
+			#ITA = {
+			#	add_offsite_building = { type = industrial_complex level = -25 }
+        	#	add_offsite_building = { type = arms_factory level = -7 }
+			#}
 		}
 	}
 

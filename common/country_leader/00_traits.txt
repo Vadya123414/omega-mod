@@ -14954,7 +14954,7 @@ leader_traits = {
 
 	army_chief_drill_1 = { # Decreases training time for ground units
 		sprite = 5
-		training_time_army_factor = -0.05
+		training_time_army_factor = -0.1
 		experience_gain_army = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -14971,7 +14971,7 @@ leader_traits = {
 
 	army_chief_drill_2 = { # Decreases training time for ground units
 		sprite = 5
-		training_time_army_factor = -0.1
+		training_time_army_factor = -0.2
 		experience_gain_army = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -14988,7 +14988,7 @@ leader_traits = {
 
 	army_chief_drill_3 = { # Decreases training time for ground units
 		sprite = 5
-		training_time_army_factor = -0.15
+		training_time_army_factor = -0.3
 		experience_gain_army = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15058,7 +15058,7 @@ leader_traits = {
 
 	army_chief_organizational_1 = { # Ground units get 4 more Organization
 		sprite = 5
-		army_org_factor = 0.04
+		army_org_factor = 0.05
 		experience_gain_army = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15075,7 +15075,7 @@ leader_traits = {
 
 	army_chief_organizational_2 = { # Ground units get 8 more Organization
 		sprite = 5
-		army_org_factor = 0.08
+		army_org_factor = 0.1
 		experience_gain_army = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15092,7 +15092,7 @@ leader_traits = {
 
 	army_chief_organizational_3 = { # Ground units get 12 more Organization
 		sprite = 5
-		army_org_factor = 0.12
+		army_org_factor = 0.15
 		experience_gain_army = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15109,7 +15109,7 @@ leader_traits = {
 
 	army_chief_planning_1 = { #
 		sprite = 5
-		planning_speed = 0.05
+		planning_speed = 0.1
 		experience_gain_army = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15126,7 +15126,7 @@ leader_traits = {
 
 	army_chief_planning_2 = { #
 		sprite = 5
-		planning_speed = 0.10
+		planning_speed = 0.15
 		experience_gain_army = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15143,7 +15143,7 @@ leader_traits = {
 
 	army_chief_planning_3 = { #
 		sprite = 5
-		planning_speed = 0.15
+		planning_speed = 0.2
 		experience_gain_army = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15160,7 +15160,7 @@ leader_traits = {
 
 	army_chief_morale_1 = { # Ground units get 4 more Morale
 		sprite = 5
-		out_of_supply_factor = -0.03
+		out_of_supply_factor = -0.06
 		experience_gain_army = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15177,7 +15177,7 @@ leader_traits = {
 
 	army_chief_morale_2 = { # Ground units get 8 more Morale
 		sprite = 5
-		out_of_supply_factor = -0.06
+		out_of_supply_factor = -0.12
 		experience_gain_army = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15194,7 +15194,7 @@ leader_traits = {
 
 	army_chief_morale_3 = { # Ground units get 12 more Morale
 		sprite = 5
-		out_of_supply_factor = -0.09
+		out_of_supply_factor = -0.15
 		experience_gain_army = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15264,7 +15264,7 @@ leader_traits = {
 	army_chief_entrenchment_1 = {
 		sprite = 5
 		max_dig_in = 3
-		mobilization_speed = -0.02
+		mobilization_speed = -0.1
 		experience_gain_army = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15282,7 +15282,7 @@ leader_traits = {
 	army_chief_entrenchment_2 = {
 		sprite = 5
 		max_dig_in = 5
-		mobilization_speed = -0.04
+		mobilization_speed = -0.15
 		experience_gain_army = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15300,7 +15300,7 @@ leader_traits = {
 	army_chief_entrenchment_3 = {
 		sprite = 5
 		max_dig_in = 7
-		mobilization_speed = -0.06
+		mobilization_speed = -0.2
 		experience_gain_army = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15318,7 +15318,7 @@ leader_traits = {
 
 	army_entrenchment_1 = { # Ground units entrench n% faster
 		sprite = 9
-		dig_in_speed_factor = 0.08
+		dig_in_speed_factor = 0.1
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15335,7 +15335,7 @@ leader_traits = {
 
 	army_entrenchment_2 = { # Ground units entrench 8% faster
 		sprite = 9
-		dig_in_speed_factor = 0.16
+		dig_in_speed_factor = 0.2
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15352,7 +15352,7 @@ leader_traits = {
 
 	army_entrenchment_3 = { # Ground units entrench 12% faster
 		sprite = 9
-		dig_in_speed_factor = 0.24
+		dig_in_speed_factor = 0.3
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15370,8 +15370,8 @@ leader_traits = {
 
 	army_armored_1 = { # +4 armor efficiency
 		sprite = 8
-		army_armor_attack_factor = 0.05
-	    army_armor_defence_factor = 0.05
+		army_armor_attack_factor = 0.2
+	    army_armor_defence_factor = 0.2
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15388,8 +15388,8 @@ leader_traits = {
 
 	army_armored_2 = { # +8 armor efficiency
 		sprite = 8
-		army_armor_attack_factor = 0.1
-	    army_armor_defence_factor = 0.1
+		army_armor_attack_factor = 0.3
+	    army_armor_defence_factor = 0.3
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15406,8 +15406,8 @@ leader_traits = {
 
 	army_armored_3 = { # +12 armor efficiency
 		sprite = 8
-		army_armor_attack_factor = 0.15
-	    army_armor_defence_factor = 0.15
+		army_armor_attack_factor = 0.4
+	    army_armor_defence_factor = 0.4
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15426,7 +15426,7 @@ leader_traits = {
 	army_artillery_1 = { # +4 artillery efficiency
 		sprite = 16
 		army_artillery_attack_factor = 0.1
-		army_artillery_defence_factor = 0.05
+		army_artillery_defence_factor = 0.1
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15444,7 +15444,7 @@ leader_traits = {
 	army_artillery_2 = { # +8 artillery efficiency
 		sprite = 16
 		army_artillery_attack_factor = 0.15
-		army_artillery_defence_factor = 0.1
+		army_artillery_defence_factor = 0.15
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15462,7 +15462,7 @@ leader_traits = {
 	army_artillery_3 = { # +12 artillery efficiency
 		sprite = 16
 		army_artillery_attack_factor = 0.2
-		army_artillery_defence_factor = 0.15
+		army_artillery_defence_factor = 0.2
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15480,8 +15480,8 @@ leader_traits = {
 
 	army_infantry_1 = { # +4 infantry efficiency
 		sprite = 5
-		army_infantry_attack_factor = 0.05
-		army_infantry_defence_factor = 0.1
+		army_infantry_attack_factor = 0.06
+		army_infantry_defence_factor = 0.06
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15498,8 +15498,8 @@ leader_traits = {
 
 	army_infantry_2 = { # +8 infantry efficiency
 		sprite = 5
-		army_infantry_attack_factor = 0.1
-		army_infantry_defence_factor = 0.15
+		army_infantry_attack_factor = 0.12
+		army_infantry_defence_factor = 0.12
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15517,7 +15517,7 @@ leader_traits = {
 	army_infantry_3 = { # +12 infantry efficiency
 		sprite = 5
 		army_infantry_attack_factor = 0.15
-		army_infantry_defence_factor = 0.2
+		army_infantry_defence_factor = 0.15
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15536,7 +15536,7 @@ leader_traits = {
 	army_commando_1 = { # +4 paratrooper/marine/mountain efficiency
 		sprite = 5
 		special_forces_attack_factor = 0.05
-		special_forces_cap_flat = 3
+		special_forces_cap_flat = 8
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15554,7 +15554,7 @@ leader_traits = {
 	army_commando_2 = { # +8 paratrooper/marine/mountain efficiency
 		sprite = 5
 		special_forces_attack_factor = 0.10
-		special_forces_cap_flat = 6
+		special_forces_cap_flat = 16
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15572,7 +15572,7 @@ leader_traits = {
 	army_commando_3 = { # +12 paratrooper/marine/mountain efficiency
 		sprite = 5
 		special_forces_attack_factor = 0.15
-		special_forces_cap_flat = 10
+		special_forces_cap_flat = 24
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15590,8 +15590,8 @@ leader_traits = {
 
 	army_cavalry_1 = { # +4 cavalry/motorized efficiency
 		sprite = 17
-		cavalry_attack_factor = 0.05
-		cavalry_defence_factor = 0.05
+		cavalry_attack_factor = 0.06
+		cavalry_defence_factor = 0.06
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15608,8 +15608,8 @@ leader_traits = {
 
 	army_cavalry_2 = { # +8 cavalry/motorized efficiency
 		sprite = 17
-		cavalry_attack_factor = 0.1
-		cavalry_defence_factor = 0.1
+		cavalry_attack_factor = 0.12
+		cavalry_defence_factor = 0.12
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15644,10 +15644,10 @@ leader_traits = {
 
 	army_CombinedArms_1 = { # +4 cavalry/motorized efficiency
 		sprite = 8
-		motorized_attack_factor = 0.05
-		motorized_defence_factor = 0.05
-		mechanized_attack_factor = 0.05
-		mechanized_defence_factor = 0.05
+		motorized_attack_factor = 0.06
+		motorized_defence_factor = 0.06
+		mechanized_attack_factor = 0.06
+		mechanized_defence_factor = 0.06
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15664,10 +15664,10 @@ leader_traits = {
 
 	army_CombinedArms_2 = { # +8 cavalry/motorized efficiency
 		sprite = 8
-		motorized_attack_factor = 0.1
-		motorized_defence_factor = 0.1
-		mechanized_attack_factor = 0.1
-		mechanized_defence_factor = 0.1
+		motorized_attack_factor = 0.12
+		motorized_defence_factor = 0.12
+		mechanized_attack_factor = 0.12
+		mechanized_defence_factor = 0.12
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15705,7 +15705,7 @@ leader_traits = {
 
 	army_regrouping_1 = { # Org regenerates 4% faster
 		sprite = 5
-		army_morale_factor = 0.04
+		army_morale_factor = 0.06
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15722,7 +15722,7 @@ leader_traits = {
 
 	army_regrouping_2 = { # Org regenerates 8% faster
 		sprite = 5
-		army_morale_factor = 0.08
+		army_morale_factor = 0.12
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15739,7 +15739,7 @@ leader_traits = {
 
 	army_regrouping_3 = { # Org regenerates 12% faster
 		sprite = 5
-		army_morale_factor = 0.12
+		army_morale_factor = 0.15
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -15809,7 +15809,7 @@ leader_traits = {
 
 	army_logistics_1 = {  # Ground units suffer 4% less attrition
 		sprite = 6
-		attrition = -0.04
+		attrition = -0.06
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15826,7 +15826,7 @@ leader_traits = {
 
 	army_logistics_2 = {  # Ground units suffer 8% less attrition
 		sprite = 6
-		attrition = -0.08
+		attrition = -0.1
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15843,7 +15843,7 @@ leader_traits = {
 
 	army_logistics_3 = {  # Ground units suffer 12% less attrition
 		sprite = 6
-		attrition = -0.12
+		attrition = -0.15
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16004,7 +16004,7 @@ leader_traits = {
 
 	air_chief_safety_1 = {  # Rate of air accidents reduced by 5%
 		sprite = 1
-		air_accidents_factor = -0.05
+		air_accidents_factor = -0.1
 		experience_gain_air = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16021,7 +16021,7 @@ leader_traits = {
 
 	air_chief_safety_2 = {  # Rate of air accidents reduced by 10%
 		sprite = 1
-		air_accidents_factor = -0.1
+		air_accidents_factor = -0.15
 		experience_gain_air = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16038,7 +16038,7 @@ leader_traits = {
 
 	air_chief_safety_3 = {  # Rate of air accidents reduced by 15%
 		sprite = 1
-		air_accidents_factor = -0.15
+		air_accidents_factor = -0.2
 		experience_gain_air = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16121,7 +16121,7 @@ leader_traits = {
 
 	air_chief_ground_support_1 = {  # Air superiority impact on land units improved by 5%
 		sprite = 2
-		army_bonus_air_superiority_factor = 0.05
+		army_bonus_air_superiority_factor = 0.1
 		experience_gain_air = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16138,7 +16138,7 @@ leader_traits = {
 
 	air_chief_ground_support_2 = {  # Air superiority impact on land units improved by 10%
 		sprite = 2
-		army_bonus_air_superiority_factor = 0.1
+		army_bonus_air_superiority_factor = 0.15
 		experience_gain_air = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16155,7 +16155,7 @@ leader_traits = {
 
 	air_chief_ground_support_3 = {  # Air superiority impact on land units improved by 15%
 		sprite = 2
-		army_bonus_air_superiority_factor = 0.15
+		army_bonus_air_superiority_factor = 0.2
 		experience_gain_air = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16226,7 +16226,7 @@ leader_traits = {
 
 	air_air_combat_training_1 = {  # Chance of ace generating is increased by 5%
 		sprite = 1
-		air_ace_generation_chance_factor = 0.05
+		air_ace_generation_chance_factor = 0.1
 		#experience_gain_air = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16243,7 +16243,7 @@ leader_traits = {
 
 	air_air_combat_training_2 = {  # Chance of ace generating is increased by 10%
 		sprite = 1
-		air_ace_generation_chance_factor = 0.1
+		air_ace_generation_chance_factor = 0.15
 		#experience_gain_air = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16260,7 +16260,7 @@ leader_traits = {
 
 	air_air_combat_training_3 = {  # Chance of ace generating is increased by 15%
 		sprite = 1
-		air_ace_generation_chance_factor = 0.15
+		air_ace_generation_chance_factor = 0.2
 		#experience_gain_air = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16277,9 +16277,9 @@ leader_traits = {
 
 	air_naval_strike_1 = {
 		sprite = 2
-		naval_strike_attack_factor = 0.02
-		naval_strike_targetting_factor = 0.02
-		naval_strike_agility_factor = 0.02
+		naval_strike_attack_factor = 0.03
+		naval_strike_targetting_factor = 0.03
+		naval_strike_agility_factor = 0.03
 		#experience_gain_air = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16296,9 +16296,9 @@ leader_traits = {
 
 	air_naval_strike_2 = {
 		sprite = 2
-		naval_strike_attack_factor = 0.03
-		naval_strike_targetting_factor = 0.03
-		naval_strike_agility_factor = 0.03
+		naval_strike_attack_factor = 0.06
+		naval_strike_targetting_factor = 0.06
+		naval_strike_agility_factor = 0.06
 		#experience_gain_air = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16315,9 +16315,9 @@ leader_traits = {
 
 	air_naval_strike_3 = {
 		sprite = 2
-		naval_strike_attack_factor = 0.05
-		naval_strike_targetting_factor = 0.05
-		naval_strike_agility_factor = 0.05
+		naval_strike_attack_factor = 0.09
+		naval_strike_targetting_factor = 0.09
+		naval_strike_agility_factor = 0.09
 		#experience_gain_air = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16335,7 +16335,7 @@ leader_traits = {
 
 	air_bomber_interception_1 = {
 		sprite = 1
-		air_intercept_efficiency = 0.05
+		air_intercept_efficiency = 0.06
 		#experience_gain_air = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16352,7 +16352,7 @@ leader_traits = {
 
 	air_bomber_interception_2 = {
 		sprite = 1
-		air_intercept_efficiency = 0.10
+		air_intercept_efficiency = 0.12
 		#experience_gain_air = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16387,7 +16387,7 @@ leader_traits = {
 
 	air_air_superiority_1 = {
 		sprite = 1
-		air_superiority_efficiency = 0.05
+		air_superiority_efficiency = 0.06
 		#experience_gain_air = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16404,7 +16404,7 @@ leader_traits = {
 
 	air_air_superiority_2 = {
 		sprite = 1
-		air_superiority_efficiency = 0.1
+		air_superiority_efficiency = 0.12
 		#experience_gain_air = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16439,8 +16439,8 @@ leader_traits = {
 
 	air_close_air_support_1 = {
 		sprite = 1
-		air_cas_efficiency = 0.05
-		ground_attack_factor = 0.03
+		air_cas_efficiency = 0.1
+		ground_attack_factor = 0.04
 		#experience_gain_air = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16457,8 +16457,8 @@ leader_traits = {
 
 	air_close_air_support_2 = {
 		sprite = 1
-		air_cas_efficiency = 0.1
-		ground_attack_factor = 0.05
+		air_cas_efficiency = 0.15
+		ground_attack_factor = 0.08
 		#experience_gain_air = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16475,8 +16475,8 @@ leader_traits = {
 
 	air_close_air_support_3 = {
 		sprite = 1
-		air_cas_efficiency = 0.15
-		ground_attack_factor = 0.08
+		air_cas_efficiency = 0.2
+		ground_attack_factor = 0.12
 		#experience_gain_air = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16494,7 +16494,7 @@ leader_traits = {
 
 	air_strategic_bombing_1 = {
 		sprite = 2
-		air_strategic_bomber_defence_factor = 0.01
+		air_strategic_bomber_defence_factor = 0.03
 		air_strategic_bomber_bombing_factor = 0.03
 		#experience_gain_air = @experience_gain_low
 
@@ -16512,8 +16512,8 @@ leader_traits = {
 
 	air_strategic_bombing_2 = {
 		sprite = 2
-		air_strategic_bomber_defence_factor = 0.02
-		air_strategic_bomber_bombing_factor = 0.05
+		air_strategic_bomber_defence_factor = 0.06
+		air_strategic_bomber_bombing_factor = 0.06
 		#experience_gain_air = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16530,7 +16530,7 @@ leader_traits = {
 
 	air_strategic_bombing_3 = {
 		sprite = 2
-		air_strategic_bomber_defence_factor = 0.03
+		air_strategic_bomber_defence_factor = 0.09
 		air_strategic_bomber_bombing_factor = 0.09
 		#experience_gain_air = @experience_gain_high
 
@@ -16704,9 +16704,9 @@ leader_traits = {
 
 	navy_chief_naval_aviation_1 = {
 		sprite = 1
-		navy_carrier_air_attack_factor = 0.03
-		navy_carrier_air_targetting_factor = 0.03
-		navy_carrier_air_agility_factor = 0.04
+		navy_carrier_air_attack_factor = 0.05
+		navy_carrier_air_targetting_factor = 0.05
+		navy_carrier_air_agility_factor = 0.05
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16723,9 +16723,9 @@ leader_traits = {
 
 	navy_chief_naval_aviation_2 = {
 		sprite = 1
-		navy_carrier_air_attack_factor = 0.06
-		navy_carrier_air_targetting_factor = 0.07
-		navy_carrier_air_agility_factor = 0.08
+		navy_carrier_air_attack_factor = 0.1
+		navy_carrier_air_targetting_factor = 0.1
+		navy_carrier_air_agility_factor = 0.1
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16742,8 +16742,8 @@ leader_traits = {
 
 	navy_chief_naval_aviation_3 = {
 		sprite = 1
-		navy_carrier_air_attack_factor = 0.1
-		navy_carrier_air_targetting_factor = 0.12
+		navy_carrier_air_attack_factor = 0.15
+		navy_carrier_air_targetting_factor = 0.15
 		navy_carrier_air_agility_factor = 0.15
 		experience_gain_navy = @chief_experience_gain_high
 
@@ -16823,7 +16823,7 @@ leader_traits = {
 
 	navy_chief_commerce_raiding_1 = {
 		sprite = 3
-		convoy_raiding_efficiency_factor = 0.1
+		convoy_raiding_efficiency_factor = 0.15
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16840,7 +16840,7 @@ leader_traits = {
 
 	navy_chief_commerce_raiding_2 = {
 		sprite = 3
-		convoy_raiding_efficiency_factor = 0.15
+		convoy_raiding_efficiency_factor = 0.2
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16857,7 +16857,7 @@ leader_traits = {
 
 	navy_chief_commerce_raiding_3 = {
 		sprite = 3
-		convoy_raiding_efficiency_factor = 0.2
+		convoy_raiding_efficiency_factor = 0.25
 		experience_gain_navy = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -16890,7 +16890,7 @@ leader_traits = {
 	navy_chief_reform_1 = {
 		sprite = 3
 		experience_gain_navy = @chief_experience_gain_low
-		experience_gain_navy_factor = 0.05
+		experience_gain_navy_factor = 0.1
 
 		command_cap_increase = @tier1_cp_cap_increase
 		command_power = @tier1_cp_cost
@@ -16907,7 +16907,7 @@ leader_traits = {
 	navy_chief_reform_2 = {
 		sprite = 3
 		experience_gain_navy = @chief_experience_gain_medium
-		experience_gain_navy_factor = 0.1
+		experience_gain_navy_factor = 0.15
 
 		command_cap_increase = @tier2_cp_cap_increase
 		command_power = @tier2_cp_cost
@@ -16924,7 +16924,7 @@ leader_traits = {
 	navy_chief_reform_3 = {
 		sprite = 3
 		experience_gain_navy = @chief_experience_gain_high
-		experience_gain_navy_factor = 0.15
+		experience_gain_navy_factor = 0.2
 
 		command_cap_increase = @tier3_cp_cap_increase
 		command_power = @tier3_cp_cost
@@ -16940,7 +16940,7 @@ leader_traits = {
 
 	navy_chief_maneuver_1 = { # Naval units move 5% faster
 		sprite = 3
-		naval_speed_factor = 0.05
+		naval_speed_factor = 0.1
 		experience_gain_navy = @chief_experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -16957,7 +16957,7 @@ leader_traits = {
 
 	navy_chief_maneuver_2 = { # Naval units move 10% faster
 		sprite = 3
-		naval_speed_factor = 0.1
+		naval_speed_factor = 0.15
 		experience_gain_navy = @chief_experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -16974,7 +16974,7 @@ leader_traits = {
 
 	navy_chief_maneuver_3 = { # Naval units move 15% faster
 		sprite = 3
-		naval_speed_factor = 0.15
+		naval_speed_factor = 0.2
 		experience_gain_navy = @chief_experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -17148,7 +17148,7 @@ leader_traits = {
 
 	navy_amphibious_assault_1 = {
 		sprite = 3
-		amphibious_invasion = 0.05
+		amphibious_invasion = 0.1
 		#experience_gain_navy = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -17165,7 +17165,7 @@ leader_traits = {
 
 	navy_amphibious_assault_2 = {
 		sprite = 3
-		amphibious_invasion = 0.1
+		amphibious_invasion = 0.15
 		#experience_gain_navy = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -17182,7 +17182,7 @@ leader_traits = {
 
 	navy_amphibious_assault_3 = {
 		sprite = 3
-		amphibious_invasion = 0.15
+		amphibious_invasion = 0.2
 		#experience_gain_navy = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
@@ -17571,7 +17571,7 @@ leader_traits = {
 	army_chief_army_high_command = { # Werner von Fritsch (Oberkommando des Heeres)
 		sprite = 16
 		army_artillery_attack_factor = 0.15
-		army_artillery_defence_factor = 0.1
+		army_artillery_defence_factor = 0.15
 		max_planning_factor = 0.1
 		experience_gain_army = @chief_experience_gain_medium
 

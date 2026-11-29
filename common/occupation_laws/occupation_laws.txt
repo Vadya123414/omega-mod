@@ -1206,7 +1206,7 @@ GER_SS_occupation = {
 	sound_effect = "Martial_Law_Interface_Harsh_Quotas_Occupation"
 
 	state_modifier = {
-		resistance_target 				= -0.20
+		resistance_target 				= -0.35
 		resistance_damage_to_garrison 	= 0.10
 		local_manpower 					= -0.15
 		required_garrison_factor 		= 0.05

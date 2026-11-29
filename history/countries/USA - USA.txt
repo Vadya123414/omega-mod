@@ -203,6 +203,9 @@ if = {
 		idea = zakup_no
 		days = 1095
 	}
+	every_country = {
+		add_ideas = VUP_vintovka
+    }
 }
 
 set_grand_doctrine = superior_firepower

@@ -1,6 +1,23 @@
 on_actions = {
 	on_startup = {
 		effect = {
+			on_monthly = {
+				effect = {
+					if = {
+						limit = {
+							NOT = { has_global_flag = VUP_scw_over_no_volunteers }
+							date > 1937.4.1
+							has_global_flag = VUP_Hist_version
+							41 = {
+								controller = {
+									has_war = no
+								}
+							}
+						}
+						set_global_flag = VUP_scw_over_no_volunteers
+					}
+				}
+			}
 			GER = {
 				if = {
 					limit = {
@@ -272,6 +289,106 @@ on_actions = {
 				}
 				GER = {
 					country_event = { id = capcap_ger_sov.a hours = 1 }
+				}
+			}
+		}
+	}
+
+	on_weekly_CHI = {
+		effect = {
+			if = {
+				limit = {
+					has_war = yes
+					surrender_progress > 0.9
+				}
+				if = {
+					limit = { JAP = { has_war_with = ROOT } }
+					JAP = {
+						annex_country = { 
+							target = CHI 
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = GDC  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = GXC  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = YUN  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = SIC  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = XSM  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = KHM  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = SIK  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = GSM  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = NXM  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = XIC  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = PRC  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = SHX  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = HBC  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = GSM  
+							transfer_troops = no
+						}
+						annex_country = { 
+							target = SND  
+							transfer_troops = no
+						}
+					}
+				}
+			}
+		}
+	}
+
+	on_weekly_ETH = {
+		effect = {
+			if = {
+				limit = {
+					has_war = yes
+					surrender_progress > 0.9
+				}
+				if = {
+					limit = { ITA = { has_war_with = ROOT } }
+					ITA = {
+						annex_country = { 
+							target = ETH 
+							transfer_troops = no
+						}
+					}
 				}
 			}
 		}
