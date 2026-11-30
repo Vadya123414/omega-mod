@@ -21321,7 +21321,10 @@ focus_tree = {
 			
 			if = {
 				limit = { 
-					has_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
+					OR = {
+						has_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
+						has_dynamic_modifier = { modifier = GER_economy_of_conquest_modifier }
+					}
 				}				
 				custom_effect_tooltip = GER_modify_mefo_bills_modifier_tt
 				add_to_variable = { 
