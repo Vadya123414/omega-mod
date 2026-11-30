@@ -17,6 +17,14 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
+		
+		
+		1955.5.14 = {
+			owner = VIN
+			controller = VIN
+			add_core_of = VIN
+			add_core_of = CHM
+		}
 
 	}
 

@@ -20,6 +20,11 @@ state = {
 				remove_core_of = GXC
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 		add_core_of = CHI
 		add_core_of = PRC
 
@@ -35,18 +40,6 @@ state = {
 
 		victory_points = { 
 			10004 1 # Fangchenggang
-		}
-
-		1938.10.25 = {
-			
-			remove_core_of = GXC
-			owner = CHI
-			
-			JAP = {
-				set_province_controller = 1018
-				set_province_controller = 4023
-				set_province_controller = 10004
-			} 			
 		}
 	}
 

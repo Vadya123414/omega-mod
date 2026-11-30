@@ -20,6 +20,11 @@ state = {
 		victory_points = {
 			1612 1 # Yichang 
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		1938.10.25 = {
 			buildings = {

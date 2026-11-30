@@ -1,6 +1,14 @@
 on_actions = {
 	on_startup = {
 		effect = {
+			if = {
+				limit = {
+					has_start_date > 1950.1.1
+				}
+				USA = {
+					VUP_coldwar_world_setup = yes
+				}
+			}
 			on_monthly = {
 				effect = {
 					if = {
@@ -53,6 +61,7 @@ on_actions = {
 				limit = {
 					is_ai = no
 					NOT = {
+						has_country_flag = VUP_ColdWar_scenario
 						has_country_flag = VUP_Hist_version
 						tag = MON
 						tag = IRE
@@ -75,6 +84,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}
@@ -86,7 +96,10 @@ on_actions = {
 				if = {
 					limit = {
 						is_ai = no
+						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
+						}
 					}
 					country_event = { id = obuchenie.rom }
 				}
@@ -97,6 +110,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}
@@ -109,6 +123,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}
@@ -121,6 +136,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}
@@ -133,6 +149,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}
@@ -145,6 +162,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}
@@ -157,6 +175,7 @@ on_actions = {
 					limit = {
 						is_ai = no
 						NOT = {
+							has_country_flag = VUP_ColdWar_scenario
 							has_country_flag = VUP_Hist_version
 						}
 					}

@@ -21,6 +21,11 @@ state={
 			}
 		}
 		add_core_of = PAK
+		
+		1955.5.14 = {
+			owner = PAK
+			controller = PAK
+		}
 
 	}
 

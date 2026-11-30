@@ -42,6 +42,11 @@ state={
 				days = 300
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 	}
 

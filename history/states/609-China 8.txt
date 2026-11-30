@@ -42,6 +42,11 @@ state = {
 			}
 
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		victory_points = {
 			11822 2 # Tongzhou

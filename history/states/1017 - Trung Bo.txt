@@ -25,6 +25,13 @@ state = {
 		victory_points = {
 			4379 3 # Hué
 		}
+		
+		
+		1955.5.14 = {
+			owner = VIN
+			controller = VIN
+			add_core_of = CHM
+		}
 
 	}
 

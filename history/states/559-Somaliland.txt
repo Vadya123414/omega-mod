@@ -23,6 +23,11 @@ state=
 				naval_base = 2
 			}
 		}
+		
+		1955.5.14 = {
+			owner = ETH
+			controller = ETH
+		}
 	}
 	provinces = {
 		1964 1966 2020 2063 4909 5065 8164 10818 10891 10928  12840  12991 	

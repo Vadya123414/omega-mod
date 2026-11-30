@@ -19,6 +19,12 @@ state = {
 		victory_points = {
 			9515 3 # Regensburg
 		}
+		
+		1955.5.14 = {
+			owner = WGR
+			controller = WGR
+			add_core_of = WGR
+		}
 	}
 
 	provinces = {

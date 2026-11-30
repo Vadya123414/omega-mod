@@ -1,0 +1,46 @@
+division_template = {
+	name = "Infantry Division Champa"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+units = { 
+	division = {
+		name = "5"
+		location = 10309 
+		division_template = "Infantry Division Champa"
+		start_experience_factor = 0.2
+
+	}
+	division = {
+		name = "4"
+		location = 7229 
+		division_template = "Infantry Division Champa"
+		start_experience_factor = 0.2
+
+	}
+	division = {
+		name = "3"
+		location = 7426 
+		division_template = "Infantry Division Champa"
+		start_experience_factor = 0.2
+
+	}
+	division = {
+		name = "2"
+		location = 12210 
+		division_template = "Infantry Division Champa"
+		start_experience_factor = 0.2
+
+	}
+	division = {
+		name = "1"
+		location = 1374 
+		division_template = "Infantry Division Champa"
+		start_experience_factor = 0.2
+
+	}
+}

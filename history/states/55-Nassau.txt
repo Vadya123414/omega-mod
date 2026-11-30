@@ -57,6 +57,12 @@ state = {
 				industrial_complex = 4
 			}
 		}
+		
+		1955.5.14 = {
+			owner = WGR
+			controller = WGR
+			add_core_of = WGR
+		}
 	}
 
 	provinces = {

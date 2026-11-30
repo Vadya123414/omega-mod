@@ -390,6 +390,16 @@ characters={
 				}
 			}
 		}
+
+		country_leader={
+			ideology=conservatism
+			traits = {
+				blitzkrieg_theorist
+				stalin_great_commander
+			}
+			expire="1965.1.1.1"
+			id=-1
+		}
 		
 		corps_commander={
 			traits={ media_personality harsh_leader armor_officer }

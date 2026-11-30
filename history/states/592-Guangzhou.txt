@@ -22,6 +22,11 @@ state={
 				remove_core_of = GXC
 			}
 		}	
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 		add_core_of = CHI
 		add_core_of = PRC
 		

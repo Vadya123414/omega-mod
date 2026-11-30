@@ -33,6 +33,11 @@ state = {
 		victory_points = {
 			11976 1 # Ma'an
 		}
+		
+		1955.5.14 = {
+			owner = JOR
+			controller = JOR
+		}
 
 	}
 

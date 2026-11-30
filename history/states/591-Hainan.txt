@@ -29,6 +29,11 @@ state={
 			994 1 # Yaxian 
 		}
 		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
+		
 		buildings = {
 			infrastructure = 1
 			air_base = 1

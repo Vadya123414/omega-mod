@@ -2203,6 +2203,9 @@ characters = {
 	SOV_nikita_khrushchyov = {
 		name = SOV_nikita_khrushchyov
 		portraits = {
+			civilian = {
+				large="GFX_portrait_nikita_khrushchev"
+			}
 			army = {
 				small = "GFX_idea_nikita_khrushchev"
 			}
@@ -2214,6 +2217,15 @@ characters = {
 				SOV_advisor_is_aligned_centre = yes 
 			}
 			has_government = communism
+		}
+
+		country_leader={
+			ideology=leninism
+			traits = {
+				veteran_communist
+			}
+			expire="1965.1.1.1"
+			id=-1
 		}
 
 		advisor = {

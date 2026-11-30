@@ -24,7 +24,12 @@ state = {
 		owner = AFA
 		add_core_of = ETH
 		add_core_of = AFA
-
+		
+		
+		1955.5.14 = {
+			owner = ETH
+			controller = ETH
+		}
 	}
 
 	provinces = {

@@ -29,6 +29,11 @@ state = {
 			7174 1 # Quzhou
 		}
 		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
+		
 		buildings = {
 
 			infrastructure = 2

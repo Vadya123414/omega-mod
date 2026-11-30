@@ -1,7 +1,7 @@
 ﻿l_russian:
  BM_HISTORY_TITLE: "Краткая история"
- GATHERING_STORM_NAME: "Non-Hist"
- Hist_NAME: "Hist"
+ GATHERING_STORM_NAME: "Не историческая игра"
+ Hist_NAME: "Историческая игра"
  GATHERING_STORM_DESC: "Режим с новым дополнительным контентом."
  Hist_DESC: "Режим ориентирован для хист каток."
  HITTING_FAN_NAME: "И начинается"

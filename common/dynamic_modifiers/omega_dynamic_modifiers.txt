@@ -119,3 +119,14 @@ sov_fabriki = {
 	icon = GFX_modifiers_generic_military_plans
 	local_building_slots_factor = 0.40
 }
+
+proxi_voina = {
+	attacker_modifier = yes
+	icon = GFX_modifiers_generic_military_plans
+	
+	air_cas_present_factor = -0.5
+	army_attack_factor = -0.5
+	army_speed_factor = -0.5
+	ground_attack_factor = -0.5
+	local_org_regain = -0.15
+}

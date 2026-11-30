@@ -23,6 +23,11 @@ state={
 		victory_points = {
 			2015 2 # Kashgar
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 	}
 
 

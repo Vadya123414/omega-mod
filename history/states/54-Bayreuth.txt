@@ -38,6 +38,12 @@ state = {
 				air_base = 3
 			}
 		}
+		
+		1955.5.14 = {
+			owner = WGR
+			controller = WGR
+			add_core_of = WGR
+		}
 	}
 
 	provinces = {

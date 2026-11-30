@@ -1,0 +1,284 @@
+bookmarks = {
+	bookmark = {
+		name = "VUP_COLDWAR_NAME"
+		desc = "VUP_COLDWAR_DESC"
+		date = 1955.5.14.12
+		picture = "GFX_select_date_1955"
+		default_country = "USA"
+		default = yes
+
+		"USA" = {
+			history = "USA_VUP_COLDWAR_DESC"
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"SOV" = {
+			history = "SOV_VUP_COLDWAR_DESC"
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"ENG" = {
+			history = "ENG_VUP_COLDWAR_DESC"
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"FRA" = {
+			history = "FRA_VUP_COLDWAR_DESC"
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"PRC" = {
+			history = ""
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"JAP" = {
+			history = ""
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"ITA" = {
+			history = ""
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"---"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"DDR" = {
+			minor = yes
+			history = "DDR_VUP_COLDWAR_DESC"
+			ideology = communism
+		}
+		"WGR" = {
+			minor = yes
+			history = "WGR_VUP_COLDWAR_DESC"
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"AST" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"SAF" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"CAN" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"RAJ" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"MON" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"POL" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"CZE" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"ROM" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"BUL" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"HUN" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"IRE" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"HON" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"ISR" = {
+			minor = yes
+			history = " "
+			ideology = democratic
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"VIN" = {
+			minor = yes
+			history = " "
+			ideology = communism
+			available = { 	} 
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		effect = {
+            randomize_weather = 12345
+			every_country = {
+				set_country_flag = VUP_ColdWar_scenario
+			}
+			set_global_flag = VUP_ColdWar_scenario
+		}
+	}
+}

@@ -24,12 +24,14 @@ state = {
                 }
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		victory_points = {
 			11913 20 # Nanjing
-		}
-		1938.10.25 = {
-			controller = JAP
 		}
 	}
 

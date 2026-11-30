@@ -25,6 +25,11 @@ state = {
 				}
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		victory_points = {
 			8127 3 # Yinchuan
@@ -42,21 +47,6 @@ state = {
 				NXM = { transfer_state = PREV }
 				add_core_of = NXM
 				remove_core_of = XSM
-			}
-		}
-
-
-		1938.10.25 = {
-			if = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger" 
-					}
-				}
-				CHI = {
-					transfer_state = PREV
-
-				}
 			}
 		}
 

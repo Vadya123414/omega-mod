@@ -31,13 +31,40 @@ ideas = {
 			
 			equipment_bonus = {
 				infantry_equipment = {
-					build_cost_ic = 1
+					build_cost_ic = 0.75
+					instant = yes
+				}
+				artillery = {
+					build_cost_ic = 0.145
+					instant = yes
+				}
+				anti_air_equipment = {
+					build_cost_ic = 0.001
 					instant = yes
 				}
 			}
 		}
 	}
 	country = {
+
+		ISR_wave_of_aliyah = {
+			picture = ARG_argentine_metropole
+			allowed = {
+				original_tag = ISR
+			}
+			available = {
+			}
+			
+			modifier = {
+				war_support_factor = 0.1
+				weekly_manpower = 500
+				army_morale_factor = 0.1
+				conscription = 0.05
+				research_speed_factor = 0.05
+				neutrality_drift = 0.03
+				non_core_manpower = 0.02
+			}
+		}
 
 		GER_luftwaffe_war_fra = {
 			picture = SWE_land_air_warfare
@@ -1836,7 +1863,35 @@ ideas = {
                 production_speed_buildings_factor = 0.15
             }
         }
+
+		FRG_nato_idea = {
+			 available = { is_in_faction_with = USA }
+			removal_cost = -1
+			picture = generic_fortify_the_borders
+			modifier = {
+				army_defence_factor = 0.05
+				war_support_factor = -0.1
+				experience_gain_army_factor = 0.10
+				training_time_factor = -0.10
+				consumer_goods_factor = -0.05
+				political_power_factor = -0.10
+			}
 		}
+
+		DRG_soviet_patron_idea = {
+			 available = { is_in_faction_with = SOV }
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				political_power_factor = 0.10
+				justify_war_goal_time = 0.25
+				production_speed_arms_factory_factor = 0.10
+				political_power_factor = -0.1
+				army_defence_factor = 0.05
+				attrition = -0.10
+			}
+		}
+	}
 
 }
 	

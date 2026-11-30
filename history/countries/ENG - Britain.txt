@@ -262,11 +262,6 @@ if = {
 		freedom_level = 0.35
 	}
 	set_autonomy = {
-		target = OMA
-		autonomous_state = autonomy_colony
-		freedom_level = 0.35
-	}
-	set_autonomy = {
 		target = CAN
 		autonomous_state = autonomy_dominion
 		freedom_level = 0.4
@@ -291,35 +286,10 @@ if = {
 		autonomous_state = autonomy_colony
 		freedom_level = 0.2
 	}
-	#set_autonomy = {
-	#	target = EGY
-	#	autonomous_state = autonomy_dominion
-	#	freedom_level = 0.2
-	#}
-	set_autonomy = {
-		target = PAL
-		autonomous_state = autonomy_integrated_puppet
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = JOR
-		autonomous_state = autonomy_colony
-		freedom_level = 0.2
-	}
-	set_autonomy = {
-		target = KUW
-		autonomous_state = autonomy_integrated_puppet
-		freedom_level = 0.5
-	}
 
 	else = {
 		puppet = MAL
 		puppet = RAJ
-		puppet = JOR
-		puppet = PAL
-		#puppet = EGY
-		puppet = KUW
-		puppet = OMA
 	}
 }
 
@@ -355,7 +325,11 @@ if = {
 	promote_character = ENG_neville_chamberlain
 	retire_character = ENG_stanley_baldwin
 	remove_ideas = george_v #Dead
-
+	complete_national_focus = crypto_bomb_focus
+	complete_national_focus = tizard_mission_focus
+	complete_national_focus = maud_focus
+	complete_national_focus = UK_secret_focus
+	complete_national_focus = royal_ordinance_focus
 	complete_national_focus = limited_rearmament_focus
 	complete_national_focus = air_defense_focus
 	complete_national_focus = radar_focus
@@ -369,6 +343,24 @@ if = {
 	complete_national_focus = uk_industrial_focus
 	complete_national_focus = ENG_vickers_experimental_facility_focus
 	complete_national_focus = ENG_steady_as_she_goes
+	complete_national_focus = general_rearmament_focus
+	complete_national_focus = air_rearmament_focus
+	complete_national_focus = fighter_command_focus
+	complete_national_focus = aircraft_production_focus
+	complete_national_focus = naval_rearmament_focus
+	complete_national_focus = uk_waves_focus
+	complete_national_focus = uk_india_focus
+	complete_national_focus = uk_free_india_focus
+	complete_national_focus = uk_australia_focus
+	complete_national_focus = uk_new_zealand_focus
+	complete_national_focus = uk_canada_focus
+	complete_national_focus = uk_south_africa_focus
+	complete_national_focus = ENG_imperial_conference
+	complete_national_focus = ENG_home_defence
+	complete_national_focus = ENG_issue_gasmasks
+	complete_national_focus = ENG_expand_the_secret_intelligence_service_focus
+	complete_national_focus = ENG_chiefs_of_staff_committee
+	complete_national_focus = ENG_special_air_service
 
 	give_guarantee = POL
 

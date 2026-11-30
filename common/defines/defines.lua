@@ -22,6 +22,8 @@ NDefines.NDiplomacy.DIPLOMACY_HOURS_BETWEEN_REQUESTS = 96 -- По умолчан
 NDefines.NAI.REMOVE_OBSOLETE_TEMPLATE_DAYS = 90 -- По умолчанию 180. ИИ быстрее очищает пустые неиспользуемые шаблоны, чтобы сэкономить оперативную память.
 NDefines.NAI.DAYS_BETWEEN_CHECK_BEST_DOCTRINE = 90 -- По умолчанию 30. ИИ реже проверяет наличие улучшений доктрины.
 NDefines.NAI.RESEARCH_DAYS_BETWEEN_WEIGHT_UPDATE = 20 -- По умолчанию 7. Выбирает теху дольше 
+NDefines.NGame.END_DATE = "1999.1.1.1"
+
 
 --Армия
 NDefines.NMilitary.FIELD_MARSHAL_DIVISIONS_CAP = 30;

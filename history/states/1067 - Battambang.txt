@@ -19,6 +19,12 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
+		
+		1955.5.14 = {
+			owner = CHM
+			controller = CHM
+			add_core_of = VIN
+		}
 	}
 
 	provinces = {

@@ -1,0 +1,47 @@
+VUP_coldwar_world_setup = {
+	if = {
+		limit = { NOT = { has_global_flag = VUP_CW_setup_done } }
+		set_global_flag = VUP_CW_setup_done
+
+		
+
+		
+		CHI = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		GER = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		ITA = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		ENG = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		SOV = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		USA = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		JAP = { if = { limit = { is_faction_leader = yes } dismantle_faction = yes } }
+		USA = {
+			create_faction = nato
+			add_to_faction = CAN
+			add_to_faction = ENG
+			add_to_faction = FRA
+			add_to_faction = ITA
+			add_to_faction = BEL
+			add_to_faction = HOL
+			add_to_faction = LUX
+			add_to_faction = DEN
+			add_to_faction = NOR
+			add_to_faction = ICE
+			add_to_faction = POR
+			add_to_faction = GRE
+			add_to_faction = TUR
+			if = { limit = { WGR = { exists = yes } } add_to_faction = WGR }
+			set_technology = { atomic_research = 1 nuclear_reactor = 1 nukes = 1 }
+		}
+		SOV = {
+			create_faction = warsaw_pact
+			add_to_faction = POL
+			add_to_faction = CZE
+			add_to_faction = HUN
+			add_to_faction = ROM
+			add_to_faction = BUL
+			add_to_faction = ALB
+			if = { limit = { DDR = { exists = yes } } add_to_faction = DDR }
+			set_technology = { atomic_research = 1 nuclear_reactor = 1 nukes = 1 }
+		}
+		ENG = { set_technology = { atomic_research = 1 nuclear_reactor = 1 nukes = 1 } }
+	}
+}

@@ -161,6 +161,14 @@ unplanned_offensive = { # on Province
 	local_org_regain = -0.5
 }
 
+proxi_voina = {
+	air_cas_present_factor = -0.5
+	army_attack_factor = -0.5
+	army_speed_factor = -0.5
+	ground_attack_factor = -0.5
+	local_org_regain = -0.15
+}
+
 night = { # On province. Multiplied by amount of darkness.
 	air_bombing_targetting = -0.5
 	carrier_traffic = -1.0

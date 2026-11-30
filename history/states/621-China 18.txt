@@ -43,6 +43,11 @@ state = {
 			controller = MEN
 
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 	}
 

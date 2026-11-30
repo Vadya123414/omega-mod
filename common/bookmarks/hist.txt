@@ -305,7 +305,7 @@ bookmarks = {
 		
 		IRE={
 			minor = yes
-			history = MON_GATHERING_STORM_DESC
+			history = ""
 			ideology = democratic
 			available = { 	} 
 			ideas = {
@@ -321,6 +321,7 @@ bookmarks = {
     		every_country = {
         		set_country_flag = VUP_Hist_version
     		}
+			set_global_flag = VUP_Hist_version
 		}
 	}
 }

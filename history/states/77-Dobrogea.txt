@@ -17,6 +17,12 @@ state={
 		}
 		add_core_of = ROM
 		add_claim_by = BUL
+		
+		1955.5.14 = {
+			owner = BUL
+			controller = BUL
+			add_core_of = BUL
+		}
 	}
 
 	provinces={

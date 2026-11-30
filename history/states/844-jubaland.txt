@@ -18,6 +18,11 @@ state = {
 			}
 			
 		}
+		
+		1955.5.14 = {
+			owner = ETH
+			controller = ETH
+		}
 	}
 	provinces = { 
 		11014 12941

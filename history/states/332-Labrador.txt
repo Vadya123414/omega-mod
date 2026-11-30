@@ -14,7 +14,11 @@ state={
 			}
 		}
 		add_core_of = CAN
-
+		
+		1955.5.14 = {
+			owner = CAN
+			controller = CAN
+		}
 	}
 
 	provinces={

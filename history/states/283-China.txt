@@ -35,26 +35,10 @@ state = {
 				remove_core_of = XSM
 			}
 		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger"
-					}
-				}
-				CHI = {
-					transfer_state = PREV
-				}
-			}
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = XIC
-			}		
-			owner = CHI
-			controller = CHI
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
 		}
 	}
 

@@ -20,6 +20,11 @@ state={
 		victory_points = {
 			7101 10 
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 		1939.1.1 = {
 			buildings = {
 				industrial_complex = 2

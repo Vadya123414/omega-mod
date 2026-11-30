@@ -38,6 +38,11 @@ state = {
 			controller = GER
 			add_core_of = GER
 		}
+
+		1955.5.14 = {
+			owner = AUS
+			controller = AUS
+		}
 	}
 
 	provinces = {

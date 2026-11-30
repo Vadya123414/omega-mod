@@ -27,6 +27,11 @@ state = {
 		victory_points = {
 			12446 1 # Toyohara
 		}
+		1955.5.14 = {
+			owner = SOV
+			controller = SOV
+			add_core_of = SOV
+		}
 	}
 
 	provinces = { 1322 1820 12446 }

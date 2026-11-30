@@ -29,6 +29,11 @@ state = {
 				add_core_of = SIC
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		1938.10.25 = {
 		IF = {

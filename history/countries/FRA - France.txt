@@ -16,81 +16,7 @@ if = {
 }
 
 1936.1.1.13 = {
-	29 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	785 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	15 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	14 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	30 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	16 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	24 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	18 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	17 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	28 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	27 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	20 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	735 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	851 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	21 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	32 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	22 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	26 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	33 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	23 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	25 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	19 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	806 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	31 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
-	1 = {
-		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
-	}
+	
 }
 starting_train_buffer = 2
 
@@ -132,29 +58,6 @@ if = {
 			CAS1 = 1
 			early_transport_plane = 1
 		}
-	}
-}
-
-if = {
-	limit = {
-		OR = {
-			has_dlc = "Together for Victory"
-			has_dlc = "Man the Guns"
-		}
-	}
-	set_autonomy = {
-		target = SYR
-		autonomous_state = autonomy_colony
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = LEB
-		autonomous_state = autonomy_colony
-		freedom_level = 0.5
-	}
-	else = {
-		puppet = SYR
-		puppet = LEB
 	}
 }
 
@@ -335,10 +238,17 @@ if = {
 	complete_national_focus = FRA_intervention_in_spain
 	complete_national_focus = FRA_buy_time
 	complete_national_focus = FRA_defensive_focus
-	complete_national_focus = FRA_firepower_kills
+	complete_national_focus = FRA_methodical_battle
 	complete_national_focus = FRA_go_with_britain
 	complete_national_focus = FRA_devalue_the_franc
 	complete_national_focus = FRA_invest_in_the_metropole
+	complete_national_focus = FRA_algerie_france
+	complete_national_focus = FRA_metropolitan_france
+	complete_national_focus = FRA_industrial_expansion
+	complete_national_focus = FRA_extra_research_slot
+	complete_national_focus = FRA_alpine_forts
+	complete_national_focus = FRA_fortification_focus
+	complete_national_focus = FRA_strengthen_government_support
 
 	give_guarantee = POL
 	ENG = { add_to_faction = FRA }

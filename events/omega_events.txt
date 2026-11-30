@@ -1866,3 +1866,66 @@ country_event = {
 		}
 	}
 }
+
+add_namespace = vup_isr
+
+country_event = {
+	id = vup_isr.1
+	title = vup_isr.1.t
+	desc = vup_isr.1.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	picture = GFX_report_event_SOV_atomic_program_caught
+
+	option = {
+		name = vup_isr.1.a
+
+		create_wargoal = {
+			type = take_state_focus
+			target = EGY
+			generator = { 453 }          # Синай
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = JOR
+			generator = { 455 }          # Иордания / Западный берег
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = SYR
+			generator = { 554 }          # Сирия / Голаны
+		}
+		create_wargoal = {
+			type = take_state_focus
+			target = LEB
+			generator = { 553 }          # Ливан
+		}
+
+		EGY = {
+			set_rule = { can_create_factions = yes }
+			create_faction = arab_coalition
+			add_to_faction = JOR
+			add_to_faction = SYR
+			add_to_faction = LEB
+		}
+	}
+}
+
+country_event = {
+	id = vup_isr.2
+	title = vup_isr.2.t
+	desc = vup_isr.2.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	picture = GFX_report_event_SOV_atomic_program_caught
+
+	option = {
+		name = vup_isr.2.a
+
+		create_wargoal = {
+			type = take_state_focus
+			target = CHM
+			generator = { 286 }
+		}
+	}
+}

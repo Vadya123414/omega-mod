@@ -1,6 +1,16 @@
 spriteTypes = {
 
 	spriteType = {
+        name = "GFX_select_date_1955"
+        texturefile = "gfx/interface/bookmarks/select_date_1955.dds"
+    }
+
+	spriteType = {
+		name = "GFX_portrait_nikita_khrushchev"
+		texturefile = "gfx/interface/portrait_nikita_khrushchev.dds"
+	}
+
+	spriteType = {
 		name = "GFX_focus_unavailable_joint_SOV"
 		textureFile = "gfx/interface/focusview/titlebar/focus_unavailable_joint_SOV_bg.dds"
 	}
