@@ -5,6 +5,12 @@ on_actions = {
 				limit = {
 					has_start_date > 1950.1.1
 				}
+				every_country = {
+					add_timed_idea = {
+						idea = global_war_justification_delay
+						days = 365
+					}
+				}
 				USA = {
 					VUP_coldwar_world_setup = yes
 				}

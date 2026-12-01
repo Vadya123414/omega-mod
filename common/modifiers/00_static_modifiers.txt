@@ -162,11 +162,11 @@ unplanned_offensive = { # on Province
 }
 
 proxi_voina = {
-	air_cas_present_factor = -0.5
-	army_attack_factor = -0.5
-	army_speed_factor = -0.5
-	ground_attack_factor = -0.5
-	local_org_regain = -0.15
+	air_cas_present_factor = -0.75
+	army_attack_factor = -0.75
+	army_speed_factor = -0.75
+	ground_attack_factor = -0.75
+	local_org_regain = -0.1
 }
 
 night = { # On province. Multiplied by amount of darkness.

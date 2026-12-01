@@ -47,6 +47,20 @@ ideas = {
 	}
 	country = {
 
+		global_war_justification_delay = {
+			picture = generic_neutrality_drift_bonus
+
+			allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				justify_war_goal_time = 2.0
+			}
+		}
+
 		ISR_wave_of_aliyah = {
 			picture = ARG_argentine_metropole
 			allowed = {
@@ -1865,7 +1879,6 @@ ideas = {
         }
 
 		FRG_nato_idea = {
-			 available = { is_in_faction_with = USA }
 			removal_cost = -1
 			picture = generic_fortify_the_borders
 			modifier = {
@@ -1879,7 +1892,6 @@ ideas = {
 		}
 
 		DRG_soviet_patron_idea = {
-			 available = { is_in_faction_with = SOV }
 			removal_cost = -1
 			picture = generic_war_preparation
 			modifier = {
