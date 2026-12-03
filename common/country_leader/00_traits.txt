@@ -15370,8 +15370,8 @@ leader_traits = {
 
 	army_armored_1 = { # +4 armor efficiency
 		sprite = 8
-		army_armor_attack_factor = 0.2
-	    army_armor_defence_factor = 0.2
+		army_armor_attack_factor = 0.1
+	    army_armor_defence_factor = 0.1
 		#experience_gain_army = @experience_gain_low
 
 		command_cap_increase = @tier1_cp_cap_increase
@@ -15388,8 +15388,8 @@ leader_traits = {
 
 	army_armored_2 = { # +8 armor efficiency
 		sprite = 8
-		army_armor_attack_factor = 0.3
-	    army_armor_defence_factor = 0.3
+		army_armor_attack_factor = 0.2
+	    army_armor_defence_factor = 0.2
 		#experience_gain_army = @experience_gain_medium
 
 		command_cap_increase = @tier2_cp_cap_increase
@@ -15406,8 +15406,8 @@ leader_traits = {
 
 	army_armored_3 = { # +12 armor efficiency
 		sprite = 8
-		army_armor_attack_factor = 0.4
-	    army_armor_defence_factor = 0.4
+		army_armor_attack_factor = 0.3
+	    army_armor_defence_factor = 0.3
 		#experience_gain_army = @experience_gain_high
 
 		command_cap_increase = @tier3_cp_cap_increase
