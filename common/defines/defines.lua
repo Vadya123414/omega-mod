@@ -53,13 +53,13 @@ NDefines.NMilitary.PLANNING_SPEED_NO_HQ_SCALING = 1.0;								-- То же, чт
 NDefines.NCountry.SPECIAL_FORCES_CAP_MIN = 196 --24 лимит спец войск
 --NDefines.NCountry.SPECIAL_FORCES_CAP_BASE = 0	--прирост за батальоны
 NDefines.NCountry.REINFORCEMENT_MANPOWER_DELIVERY_SPEED = 100000.0 --Модификатор скорости доставки подкрепления для армии (время в пути)
-
+NDefines.NCountry.AIR_SUPPLY_CONVERSION_SCALE = 0.05				--скейл саплай дропа с транспортников
 
 NDefines.NMilitary.TRAINING_MAX_LEVEL = 10
 NDefines.NMilitary.DEPLOY_TRAINING_MAX_LEVEL = 10
 NDefines.NMilitary.UNIT_EXP_LEVELS = {0.1, 0.122, 0.1494, 0.1816, 0.2179, 0.2576, 0.3, 0.3526, 0.4191, 0.4936, 0.57, 0.6422, 0.7043, 0.75, 0.7849, 0.8175, 0.8465, 0.8708, 0.8891, 0.9}		-- опыт для лвл
 NDefines.NMilitary.ARMY_EXP_BASE_LEVEL = 5
-NDefines.NMilitary.EXPERIENCE_COMBAT_FACTOR = 0.049
+--NDefines.NMilitary.EXPERIENCE_COMBAT_FACTOR = 0.049
 
 --Флот
 NDefines.NNavy.MAX_ORG_ON_MANUAL_MOVE = 1.0; -- Орга когда двигаешь флот
@@ -202,7 +202,7 @@ NDefines.NAI.MAX_MISSION_PER_TASKFORCE = {  -- max mission region/taskforce rati
 	0, -- HOLD (consumes fuel HOLD_MISSION_MOVEMENT_COST fuel while moving)
 	1.5, -- PATROL
 	6, -- STRIKE FORCE
-	1.5, -- CONVOY RAIDING
+	100, -- CONVOY RAIDING
 	1, -- CONVOY ESCORT
 	2, -- MINES PLANTING
 	2, -- MINES SWEEPING
