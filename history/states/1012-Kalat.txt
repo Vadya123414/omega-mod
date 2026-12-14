@@ -23,6 +23,11 @@ state={
 		victory_points = {
 			8098 1 # Kalat
 		}
+		
+		1955.5.14 = {
+			owner = PAK
+			controller = PAK
+		}
 	}
 	
 	buildings_max_level_factor=1.000

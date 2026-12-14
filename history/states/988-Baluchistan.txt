@@ -18,6 +18,11 @@ state={
 		victory_points = {
 			5105 3 # Quetta
 		}
+		
+		1955.5.14 = {
+			owner = PAK
+			controller = PAK
+		}
 
 	}
 

@@ -44,14 +44,10 @@ state = {
 			}
 
 		}
-
-		1938.10.25 = {
+		
+		1955.5.14 = {
 			owner = PRC
-			controller = PRC	
-			add_victory_points = {
-				province = 8049
-				value = 2
-			}	
+			controller = PRC
 		}
 
 	}

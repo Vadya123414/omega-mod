@@ -9,6 +9,14 @@ DIPLOMACY_SEND_EXP_FORCE_ENABLE_TRIGGER = {
         is_ai = no
     }
 }
+DIPLOMACY_SEND_VOLUNTEERS_ENABLE_TRIGGER = {
+	if = {
+		limit = {
+			has_global_flag = VUP_scw_over_no_volunteers
+		}
+		always = no
+	}
+}
 DIPLOMACY_GENERATE_WARGOAL_ENABLE_TRIGGER = {
 	if = {
 		limit = {

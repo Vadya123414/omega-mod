@@ -23,6 +23,11 @@ state={
 		buildings = {
 			infrastructure = 1
 		}
+		
+		1955.5.14 = {
+			owner = PAK
+			controller = PAK
+		}
 	}
 
 	provinces={

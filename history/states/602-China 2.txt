@@ -33,6 +33,11 @@ state={
 		victory_points = {
 			12350 1 # Hengyang 
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 	}
 

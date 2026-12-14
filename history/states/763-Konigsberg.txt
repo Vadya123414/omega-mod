@@ -30,6 +30,12 @@ state = {
 				anti_air_building = 5
 			}
 		}
+		
+		1955.5.14 = {
+			owner = SOV
+			controller = SOV
+			add_core_of = SOV
+		}
 	}
 
 	provinces = {

@@ -39,6 +39,11 @@ state={
 		}
 
 		add_core_of = EGY
+		
+		1955.5.14 = {
+			owner = EGY
+			controller = EGY
+		}
 	}
 
 	provinces={

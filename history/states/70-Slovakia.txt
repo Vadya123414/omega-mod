@@ -21,14 +21,14 @@ state = {
 			industrial_complex = 3
 			arms_factory = 2
 			air_base = 3
-			#3484 = {
-#				landmark_bojnice_castle = {
-#					level = 1
-#					allowed = {
-#						has_dlc = "Peace For Our Time"
-#					}
-#				}
-#			}
+			3484 = {
+				landmark_bojnice_castle = {
+					level = 1
+					allowed = {
+						has_dlc = "Peace For Our Time"
+					}
+				}
+			}
 
 		}
 
@@ -50,6 +50,11 @@ state = {
 		1939.3.14 = {
 			owner = SLO
 			controller = SLO
+		}
+
+		1955.5.14 = {
+			owner = CZE
+			controller = CZE
 		}
 		
 	}

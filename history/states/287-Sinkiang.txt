@@ -22,17 +22,11 @@ state = {
 				add_core_of = KHM
 			}
 		}	
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = KHM
-			}	
-			owner = SIK
-			controller = SIK		
-		}	
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 	}
 
 

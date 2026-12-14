@@ -24,6 +24,11 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		victory_points = {
 			4973 3 # Hotan
@@ -31,17 +36,6 @@ state = {
 
 		victory_points = {
 			1970 1 # Yecheng 
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = KHM
-			}	
-			owner = SIK
-			controller = SIK		
 		}
 	}
 

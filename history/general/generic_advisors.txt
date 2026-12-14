@@ -436,8 +436,8 @@ every_possible_country = {
 		token_base = generic_army_chief_off # token will be TAG_token_base
 		advisor = {
 			slot = army_chief
-			traits = { army_chief_offensive_1 }
-			cost = 50
+			traits = { army_chief_offensive_2 }
+			cost = 100
 		}
 		portraits = { 
 			army = { small = GFX_idea_generic_army_chief_off }
@@ -447,8 +447,8 @@ every_possible_country = {
 		token_base = generic_army_chief_def # token will be TAG_token_base
 		advisor = {
 			slot = army_chief
-			traits = { army_chief_defensive_1 }
-			cost = 50
+			traits = { army_chief_defensive_3 }
+			cost = 200
 		}
 		portraits = { 
 			army = { small = GFX_idea_generic_army_chief_def }
@@ -494,9 +494,45 @@ every_possible_country = {
 		token_base = generic_army_art # token will be TAG_token_base
 		advisor = {
 			slot = high_command
-			traits = { army_artillery_1 }
+			traits = { army_artillery_2 }
 			ledger = army
-			cost = 50
+			cost = 100
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_army_art }
+		}
+	}
+	generate_character = {
+		token_base = generic_army_infantry # token will be TAG_token_base
+		advisor = {
+			slot = high_command
+			traits = { army_infantry_2 }
+			ledger = army
+			cost = 100
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_army_art }
+		}
+	}
+	generate_character = {
+		token_base = generic_army_armored # token will be TAG_token_base
+		advisor = {
+			slot = high_command
+			traits = { army_armored_2 }
+			ledger = army
+			cost = 200
+		}
+		portraits = { 
+			army = { small = GFX_idea_generic_army_art }
+		}
+	}
+	generate_character = {
+		token_base = generic_army_adaptive_engineer # token will be TAG_token_base
+		advisor = {
+			slot = high_command
+			traits = { GER_adaptive_engineer }
+			ledger = army
+			cost = 150
 		}
 		portraits = { 
 			army = { small = GFX_idea_generic_army_art }
@@ -518,9 +554,9 @@ every_possible_country = {
 		token_base = generic_navy_fleet_log # token will be TAG_token_base
 		advisor = {
 			slot = high_command
-			traits = { navy_fleet_logistics_1 }
+			traits = { navy_fleet_logistics_2 }
 			ledger = navy
-			cost = 50
+			cost = 100
 		}
 		portraits = { 
 			army = { small = GFX_idea_generic_navy_fleet_log }

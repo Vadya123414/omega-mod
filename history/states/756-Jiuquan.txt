@@ -29,6 +29,11 @@ state={
 				}
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		1936.1.1 = {
 			IF = {
@@ -38,20 +43,6 @@ state={
 				GSM = { transfer_state = PREV }
 				add_core_of = GSM
 				remove_core_of = XSM
-			}
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger" 
-					}
-				}
-				CHI = {
-					transfer_state = PREV
-
-				}
 			}
 		}
 	}

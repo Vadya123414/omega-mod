@@ -19,7 +19,12 @@ state={
 		}
 		add_core_of = PAK
 		add_core_of = RAJ
-
+		
+		
+		1955.5.14 = {
+			owner = BAN
+			controller = BAN
+		}
 	}
 
 	provinces={

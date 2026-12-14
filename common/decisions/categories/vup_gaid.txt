@@ -1,6 +1,6 @@
 gaid_non_hist = {
 	icon = GFX_decision_category_generic
-	priority = 67
+	priority = 677
 	visible = {
 		NOT = {
 			has_country_flag = VUP_Hist_version
@@ -10,7 +10,7 @@ gaid_non_hist = {
 
 gaid_hist = {
 	icon = GFX_decision_category_generic
-	priority = 67
+	priority = 677
 	visible = {
 		has_country_flag = VUP_Hist_version
 	}

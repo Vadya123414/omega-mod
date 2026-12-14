@@ -21,6 +21,11 @@ state={
 		}
 		add_core_of = SYR
 		add_core_of = KUR
+		
+		1955.5.14 = {
+			owner = SYR
+			controller = SYR
+		}
 	}
 
 

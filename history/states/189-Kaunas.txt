@@ -23,6 +23,12 @@ state={
 
 		}
 		add_core_of = LIT
+		
+		1955.5.14 = {
+			owner = SOV
+			controller = SOV
+			add_core_of = SOV
+		}
 
 	}
 

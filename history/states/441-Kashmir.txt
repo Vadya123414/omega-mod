@@ -26,6 +26,11 @@ state={
 		victory_points = {
 			8005 1
 		}
+		
+		1955.5.14 = {
+			owner = PAK
+			controller = PAK
+		}
 	}
 
 	provinces={

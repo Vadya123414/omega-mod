@@ -21,6 +21,11 @@ state = {
 			arms_factory = 1
 			industrial_complex = 1
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 	}
 

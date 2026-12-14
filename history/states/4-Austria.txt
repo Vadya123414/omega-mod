@@ -49,6 +49,11 @@ state = {
 			}
 		}
 
+		1955.5.14 = {
+			owner = AUS
+			controller = AUS
+		}
+
 	}
 
 	provinces = {

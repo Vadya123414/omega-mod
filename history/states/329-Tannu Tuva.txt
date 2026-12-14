@@ -21,6 +21,12 @@ state={
 		}
 		add_core_of = TAN
 		add_core_of = SOV
+		
+		
+		1955.5.14 = {
+			owner = SOV
+			controller = SOV
+		}
 	}
 
 	provinces={

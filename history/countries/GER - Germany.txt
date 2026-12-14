@@ -436,12 +436,13 @@ IF = {
 set_war_support = 0.3
 1936.1.1.13 = {
 	set_research_slots = 5
-	set_global_flag = VUP_Hist_version
 }
 
 
 # SETUP THE 1939 SCENARIO
 1939.1.1 = {
+	if = {
+		limit = { has_start_date < 1950.1.1 }
 
 	# Setting up the required world tension
 	add_named_threat = { 
@@ -852,6 +853,7 @@ set_war_support = 0.3
 				heavy_fighter1 = 1
 			}
 		}
+	}
 	}
 }
 
@@ -1640,6 +1642,8 @@ add_ideas = {
 
 ## 1939 Start ##
 1939.1.1 = {
+	if = {
+		limit = { has_start_date < 1950.1.1 }
 
 	remove_ideas = {
 		GER_mefo_bills_1936_fake_ns
@@ -1903,4 +1907,5 @@ add_ideas = {
 	#	}
 	#	obsolete = yes
 	#}
+	}
 }

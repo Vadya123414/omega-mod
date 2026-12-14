@@ -71,90 +71,68 @@ PER_annex = {
 		days_mission_timeout = 1
 
 		timeout_effect = {
-		COL = {
-			add_equipment_to_stockpile = {
-				type = convoy_1
-				amount = 10000
-			}
-		set_cosmetic_tag = COL_neutral_game
-		set_global_flag = COL_neutral_game
-		add_ideas = BAN_BAN
-		add_ideas = free_trade
-		annex_country = { target = CUB }
-		annex_country = { target = BHU }
-		annex_country = { target = NEP }
-		annex_country = { target = ECU }
-		annex_country = { target = HON }
-		annex_country = { target = PRU }
-		annex_country = { target = BOL }
-		annex_country = { target = CHL }
-		annex_country = { target = ARG }
-		#annex_country = { target = BRA }
-		annex_country = { target = URG }
-		annex_country = { target = PAR }
-		annex_country = { target = TIB }
-		annex_country = { target = SAU }
-		#annex_country = { target = AFG }
-		annex_country = { target = SWI }
-		
-			every_state = {
-				limit = {
-					is_core_of = ECU
-					is_controlled_by = ECU
-					}
-				set_compliance = 200
-			}
-			}
 			COL = {
-		    transfer_state = 273
-            transfer_state = 552
-			transfer_state = 767
-            transfer_state = 775
-			transfer_state = 515
-            transfer_state = 514
-			transfer_state = 782
-            transfer_state = 786
-			transfer_state = 515
-            transfer_state = 514
-              }
-			 ENG = {
-		    transfer_state = 178
-            transfer_state = 689
-			transfer_state = 697
-            transfer_state = 702
-		
-              }
-			  POR = {
-			add_ideas = BAN_BAN
-			add_ideas = free_trade
-			  }
-			  SWE = {
-			add_ideas = BAN_BAN
-			add_ideas = free_trade
-			  }
+        	    add_equipment_to_stockpile = {
+        	        type = convoy_1
+        	        amount = 10000
+        	    }
+        	    set_cosmetic_tag = COL_neutral_game
+        	    set_global_flag = COL_neutral_game
+        	    add_ideas = BAN_BAN
+        	    add_ideas = free_trade
+
+        	    annex_country = { target = CUB transfer_troops = no }
+        	    annex_country = { target = BHU transfer_troops = no }
+        	    annex_country = { target = NEP transfer_troops = no }
+        	    annex_country = { target = ECU transfer_troops = no }
+        	    annex_country = { target = HON transfer_troops = no }
+        	    annex_country = { target = PRU transfer_troops = no }
+        	    annex_country = { target = BOL transfer_troops = no }
+        	    annex_country = { target = CHL transfer_troops = no }
+        	    annex_country = { target = ARG transfer_troops = no }
+        	    annex_country = { target = URG transfer_troops = no }
+        	    annex_country = { target = PAR transfer_troops = no }
+        	    annex_country = { target = TIB transfer_troops = no }
+        	    annex_country = { target = SAU transfer_troops = no }
+        	    annex_country = { target = SWI transfer_troops = no }
+
+        	    transfer_state = 273
+        	    transfer_state = 552
+        	    transfer_state = 767
+        	    transfer_state = 775
+        	    transfer_state = 515
+        	    transfer_state = 514
+        	    transfer_state = 782
+        	    transfer_state = 786
+
+        	    every_owned_state = {
+        	        limit = {
+        	            NOT = { is_core_of = COL }
+        	        }
+        	        set_compliance = 100
+        	    }
+        	}
+
+        	ENG = {
+        	    transfer_state = 178
+        	    transfer_state = 689
+        	    transfer_state = 697
+        	    transfer_state = 702
+        	}
+
+        	POR = {
+        	    add_ideas = BAN_BAN
+        	    add_ideas = free_trade
+        	}
+
+        	SWE = {
+        	    add_ideas = BAN_BAN
+        	    add_ideas = free_trade
+        	}
 		}
 		
 		complete_effect = {
-		COL = {
-		add_ideas = BAN_BAN
-		add_ideas = free_trade
-		annex_country = { target = ECU }
-		annex_country = { target = HON }
-		annex_country = { target = PRU }
-		annex_country = { target = BOL }
-		annex_country = { target = CHL }
-		annex_country = { target = ARG }
-		annex_country = { target = BRA }
-		annex_country = { target = URG }
-		annex_country = { target = PAR }
-			every_state = {
-				limit = {
-					is_core_of = ECU
-					is_controlled_by = ECU
-					}
-				set_compliance = 200
-			}
-			}
+			
 		}
 	
 	}

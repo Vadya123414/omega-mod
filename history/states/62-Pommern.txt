@@ -34,10 +34,13 @@ state = {
 		1939.1.1 = {
 			buildings = {
 				air_base = 8
-				9388 = { #Not exact match with historical location but has supplies
-					air_facility = 1 #Representing Peenemünde's Research Facilities
-				}
 			}
+		}
+		
+		1955.5.14 = {
+			owner = DDR
+			controller = DDR
+			add_core_of = DDR
 		}
 	}
 

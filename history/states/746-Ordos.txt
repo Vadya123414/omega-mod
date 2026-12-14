@@ -26,16 +26,10 @@ state={
 		buildings = {
 			infrastructure = 1
 		}
-
-		1938.10.25 = {
-			controller = JAP
-		}
 		
-		1939.1.1 = {
-			
+		1955.5.14 = {
 			owner = PRC
-			controller = MEN
-
+			controller = PRC
 		}
 	}
 	manpower=500000

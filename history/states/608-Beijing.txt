@@ -40,6 +40,11 @@ state={
 				naval_base = 2
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		victory_points = {
 			9843 20 # Beijing 

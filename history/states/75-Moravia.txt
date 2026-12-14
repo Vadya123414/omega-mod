@@ -29,6 +29,11 @@ state={
 			owner = GER
 			controller = GER
 		}
+
+		1955.5.14 = {
+			owner = CZE
+			controller = CZE
+		}
 	}
 
 	provinces={

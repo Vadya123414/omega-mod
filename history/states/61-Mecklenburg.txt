@@ -33,6 +33,12 @@ state = {
 			air_base = 3
 		}
 		
+		1955.5.14 = {
+			owner = DDR
+			controller = DDR
+			add_core_of = DDR
+		}
+		
 	}
 
 	provinces={

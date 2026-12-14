@@ -29,6 +29,11 @@ state = {
 				bunker = 1
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 
 		victory_points = { 
 			4196 3 # Fuzhou 

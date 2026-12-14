@@ -23,6 +23,12 @@ state = {
 			industrial_complex = 1
 		}
 		
+		1955.5.14 = {
+			owner = POL
+			controller = POL
+			add_core_of = POL
+		}
+		
 	}
 
 	provinces = {

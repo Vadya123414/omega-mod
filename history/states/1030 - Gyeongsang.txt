@@ -29,6 +29,11 @@ state = {
 		victory_points = {
 			12089 1 # Taikyū
 		}
+		
+		1955.5.14 = {
+			owner = KOR
+			controller = KOR
+		}
 
 	}
 

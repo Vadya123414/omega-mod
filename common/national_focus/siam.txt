@@ -5012,6 +5012,9 @@ focus_tree = {
 			factor = 15
 		}
 		available = {
+			not = {
+				has_country_flag = VUP_ColdWar_scenario
+			}
 			any_of_scopes = {
 				array = ROOT.indochina_states
 				NOT = { is_controlled_by = ROOT }
@@ -5052,6 +5055,9 @@ focus_tree = {
 			factor = 15
 		}
 		available = {
+			not = {
+				has_country_flag = VUP_ColdWar_scenario
+			}
 		}
 		#allow_branch = { 
 		#}

@@ -32,6 +32,13 @@ state = {
 		1938.3.12 = {
 			add_claim_by = GER
 		}
+
+		1955.5.14 = {
+			owner = POL
+			controller = POL
+			add_core_of = POL
+			set_demilitarized_zone = no
+		}
 	}
 
 	provinces = {

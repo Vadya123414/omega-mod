@@ -19,6 +19,12 @@ state={
 			arms_factory = 1
 		}
 		add_core_of = LAT
+		
+		1955.5.14 = {
+			owner = SOV
+			controller = SOV
+			add_core_of = SOV
+		}
 
 	}
 

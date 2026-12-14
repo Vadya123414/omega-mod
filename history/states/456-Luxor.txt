@@ -35,6 +35,11 @@ state = {
 		victory_points = {
 			11999 1 # Aswan
 		}
+		
+		1955.5.14 = {
+			owner = EGY
+			controller = EGY
+		}
 
 	}
 	provinces = {

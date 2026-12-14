@@ -32,6 +32,11 @@ state = {
 			1065 1 # Nazareth
 		}
 		
+		1955.5.14 = {
+			owner = ISR
+			controller = ISR
+		}
+		
 	}
 
 	provinces = {

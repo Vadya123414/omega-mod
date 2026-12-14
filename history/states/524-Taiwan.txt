@@ -36,6 +36,11 @@ state = {
 		victory_points = {
 			12068 1 # Gaoxiong
 		}
+		
+		1955.5.14 = {
+			owner = CHI
+			controller = CHI
+		}
 
 	}
 	provinces = {

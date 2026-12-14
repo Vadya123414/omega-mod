@@ -35,9 +35,10 @@ state = {
 			}
 
 		}
-
-		1938.10.25 = {
-			controller = JAP
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
 		}
 
 	}

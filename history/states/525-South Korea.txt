@@ -22,6 +22,11 @@ state = {
 		victory_points = {
 			7125 3 # Seoul/Keijō/Gyeongseong
 		}
+		
+		1955.5.14 = {
+			owner = KOR
+			controller = KOR
+		}
 
 	}
 

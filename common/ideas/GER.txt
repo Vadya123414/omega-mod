@@ -1126,8 +1126,17 @@ ideas = {
 
 			picture = generic_acquire_tanks
 
+			modifier = {
+				air_agility_factor = 0.05
+				air_attack_factor = 0.05
+				planning_speed = 0.1
+				out_of_supply_factor = -0.1
+				army_speed_factor = 0.05
+			}
+
 			targeted_modifier = {
 				tag = SOV
+				attack_bonus_against = 0.1
 				breakthrough_bonus_against = 0.15
 				defense_bonus_against = 0.05
 			}

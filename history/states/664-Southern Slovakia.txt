@@ -46,6 +46,13 @@ state = {
 			remove_claim_by = HUN
 			add_core_of = HUN
 		}
+
+		
+
+		1955.5.14 = {
+			owner = CZE
+			controller = CZE
+		}
 	}
 	
 	provinces = {

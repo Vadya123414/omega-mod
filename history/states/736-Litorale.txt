@@ -22,6 +22,11 @@ state = {
 			}
 
 		}
+		
+		1955.5.14 = {
+			owner = YUG
+			controller = YUG
+		}
 
 	}
 

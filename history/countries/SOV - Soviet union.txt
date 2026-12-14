@@ -882,6 +882,8 @@ add_ideas = {
 }
 add_ideas = SOV_second_five_year_plan_fake_1936_ns
 1936.1.1.13 = {
+	if = {
+		limit = { has_start_date < 1950.1.1 }
 	#add_ideas = {
 	#	no_farm_gen
 	#}
@@ -1066,6 +1068,7 @@ add_ideas = SOV_second_five_year_plan_fake_1936_ns
 	655 = {
 		add_dynamic_modifier = { modifier = sov_fabriki }
 	}
+	}
 }
 
 1939.1.1 = {
@@ -1085,6 +1088,9 @@ add_ideas = SOV_second_five_year_plan_fake_1936_ns
 		#laws
 		war_economy
 		extensive_conscription
+	}
+	remove_dynamic_modifier = { 
+		modifier = SOV_second_five_year_plan_dynamic_modifier 
 	}
 
 
@@ -1352,12 +1358,30 @@ add_ideas = SOV_second_five_year_plan_fake_1936_ns
 	complete_national_focus = SOV_develop_the_urals #35
 	complete_national_focus = SOV_the_ussr_academy_of_sciences
 	complete_national_focus = SOV_baltic_security #35 -> 1939
-
-	#FYP NS
-	add_to_variable = { SOV_fyp_production_factory_efficiency_gain_factor = 0.05 }
-	add_to_variable = { SOV_fyp_consumer_goods_factor = 0.10 }
-	remove_dynamic_modifier = { modifier = SOV_second_five_year_plan_dynamic_modifier }
-	add_dynamic_modifier = { modifier = SOV_third_five_year_plan_dynamic_modifier }
+	complete_national_focus = SOV_reorganize_the_pc_of_heavy_industry
+	complete_national_focus = SOV_industrial_modernization
+	complete_national_focus = SOV_steel_casting_industry
+	complete_national_focus = SOV_the_common_economic_space_initiative
+	complete_national_focus = SOV_military_engineering_university
+	complete_national_focus = SOV_move_industry_to_the_urals
+	complete_national_focus = SOV_leningrad_polytechnical_institute
+	complete_national_focus = SOV_the_means_to_wage_war
+	complete_national_focus = SOV_soviet_atomic_bomb_project
+	complete_national_focus = SOV_the_defense_of_moscow
+	complete_national_focus = SOV_improve_the_stalin_line
+	complete_national_focus = SOV_impregnable_forts
+	complete_national_focus = SOV_rehabilitated_military
+	complete_national_focus = SOV_desperate_measures
+	complete_national_focus = SOV_lessons_of_war
+	complete_national_focus = SOV_positive_heroism
+	complete_national_focus = SOV_policy_of_individual_security
+	complete_national_focus = SOV_reinforce_western_naval_bases
+	complete_national_focus = SOV_reinforce_southern_naval_bases
+	complete_national_focus = SOV_expand_the_aircraft_industry
+	complete_national_focus = SOV_modernize_aircraft_facilities
+	complete_national_focus = SOV_merge_aircraft_plants
+	complete_national_focus = SOV_found_the_jet_institute
+	unlock_national_focus = SOV_restoration_and_development
 
 	#DEFENSE INDUSTRY NS
 	add_to_variable = { SOV_defense_industry_production_factory_max_efficiency_factor = 0.05 }

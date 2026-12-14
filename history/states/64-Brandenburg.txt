@@ -47,9 +47,6 @@ state = {
                     }
                 }
             }
-            3499 = {
-                land_facility = 1 #Representing Kommersdorf's Research Facilities
-            }
 		}
 
 		1939.1.1 = {
@@ -59,6 +56,12 @@ state = {
 				arms_factory = 10
 				industrial_complex = 7
 			}
+		}
+		
+		1955.5.14 = {
+			owner = DDR
+			controller = DDR
+			add_core_of = DDR
 		}
 
 	}

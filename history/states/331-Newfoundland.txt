@@ -22,6 +22,11 @@ state = {
 			12505 2 
 		}
 		
+		1955.5.14 = {
+			owner = CAN
+			controller = CAN
+		}
+		
 	}
 
 	provinces = {

@@ -16,6 +16,11 @@ state = {
 			infrastructure = 0
 		}
 		
+		
+		1955.5.14 = {
+			owner = ENG
+			controller = ENG
+		}
 	}
 
 	provinces = {

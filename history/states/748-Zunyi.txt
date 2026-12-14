@@ -21,6 +21,11 @@ state={
 				air_base = 1
 			}
 		}
+		
+		1955.5.14 = {
+			owner = PRC
+			controller = PRC
+		}
 	}
 	manpower=1500000
 	state_category=pastoral

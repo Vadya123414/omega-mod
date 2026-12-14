@@ -1014,11 +1014,33 @@ add_ideas = {
 	complete_national_focus = JAP_prepare_the_southern_front
 	complete_national_focus = JAP_crackdown_on_foreign_agents
 	complete_national_focus = JAP_strategic_offensives
-
-	declare_war_on = {
-		target = CHI
-		type = puppet_wargoal_focus
-	}
+	complete_national_focus = JAP_sea_guide_the_zaibatsus
+	complete_national_focus = JAP_new_order_movement
+	complete_national_focus = JAP_imperial_rule_assistance_association
+	complete_national_focus = JAP_sea_national_defense_state
+	complete_national_focus = JAP_ichioku_isshin
+	complete_national_focus = JAP_fund_the_riken_institute
+	complete_national_focus = JAP_build_the_nishotaki_and_miyanaka_dams
+	complete_national_focus = JAP_new_industrial_city_development_policy
+	complete_national_focus = JAP_the_five_great_cities
+	complete_national_focus = JAP_ship_management_committee
+	complete_national_focus = JAP_instill_the_spirit_of_bushido
+	complete_national_focus = JAP_jungle_adaptation
+	complete_national_focus = JAP_adopt_new_assault_doctrine
+	complete_national_focus = JAP_escort_efficiency
+	complete_national_focus = JAP_sea_battleship_initiative
+	complete_national_focus = JAP_sea_bigger_better_yamato
+	complete_national_focus = JAP_sea_heavier_naval_guns
+	complete_national_focus = JAP_nationalize_suzuka_naval_arsenal
+	complete_national_focus = JAP_nationalize_fujinagata_shipyards
+	complete_national_focus = JAP_form_the_yokusan_sonendan
+	complete_national_focus = JAP_integrate_the_great_japan_youth_party
+	complete_national_focus = JAP_issue_the_senjinkun_military_code
+	complete_national_focus = JAP_issue_the_shinmin_no_michi_manifesto
+	#declare_war_on = {
+	#	target = CHI
+	#	type = puppet_wargoal_focus
+	#}
 	
 	set_technology = {
 

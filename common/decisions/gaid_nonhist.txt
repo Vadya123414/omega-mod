@@ -12,6 +12,7 @@ gaid_non_hist = {
 		}
 
 		visible = {
+			has_start_date < 1950.1.1
 			is_ai = no
 			NOT = { has_country_flag = VUP_Hist_version }
 		}
@@ -28,7 +29,7 @@ gaid_non_hist = {
 				country_event = { id = obuchenie.can }
 			}
 			else_if = {
-				limit = {AND = {has_global_flag = VUP_Hist_version tag = ROM }}
+				limit = { tag = ROM }
 				country_event = { id = obuchenie.rom }
 			}
 			else_if = {
