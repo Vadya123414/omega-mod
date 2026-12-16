@@ -2152,7 +2152,9 @@ focus_tree = {
 		relative_position_id = MAN_tsr_promote_manchu_identity
 
 		cost = 10
-
+		allow_branch = {
+			NOT = {has_country_flag = VUP_Hist_version}
+		}
 		ai_will_do = {
 			base = 1
 			modifier = {

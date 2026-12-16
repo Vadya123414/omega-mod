@@ -8,8 +8,7 @@
                 industrial_capacity_dockyard = -0.2
 			}
             cancel = {
-                OR = {
-                        NOT = {has_global_flag = VUP_Hist_version}
+                AND = {
                         NOT = {has_idea = MTG_naval_treaty_adherent}
                         NOT = {has_idea = MTG_naval_treaty_adherent_reduced}
                         NOT = {has_idea = MTG_naval_treaty_cheating}
