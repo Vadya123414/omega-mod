@@ -53,13 +53,13 @@ NDefines.NMilitary.PLANNING_SPEED_NO_HQ_SCALING = 1.0;								-- То же, чт
 NDefines.NCountry.SPECIAL_FORCES_CAP_MIN = 196 --24 лимит спец войск
 --NDefines.NCountry.SPECIAL_FORCES_CAP_BASE = 0	--прирост за батальоны
 NDefines.NCountry.REINFORCEMENT_MANPOWER_DELIVERY_SPEED = 100000.0 --Модификатор скорости доставки подкрепления для армии (время в пути)
-NDefines.NCountry.AIR_SUPPLY_CONVERSION_SCALE = 0.05				--скейл саплай дропа с транспортников
+
 
 NDefines.NMilitary.TRAINING_MAX_LEVEL = 10
 NDefines.NMilitary.DEPLOY_TRAINING_MAX_LEVEL = 10
 NDefines.NMilitary.UNIT_EXP_LEVELS = {0.1, 0.122, 0.1494, 0.1816, 0.2179, 0.2576, 0.3, 0.3526, 0.4191, 0.4936, 0.57, 0.6422, 0.7043, 0.75, 0.7849, 0.8175, 0.8465, 0.8708, 0.8891, 0.9}		-- опыт для лвл
 NDefines.NMilitary.ARMY_EXP_BASE_LEVEL = 5
---NDefines.NMilitary.EXPERIENCE_COMBAT_FACTOR = 0.049
+NDefines.NMilitary.EXPERIENCE_COMBAT_FACTOR = 0.049
 
 --Флот
 NDefines.NNavy.MAX_ORG_ON_MANUAL_MOVE = 1.0; -- Орга когда двигаешь флот
@@ -332,11 +332,11 @@ NDefines.NAI.DEPLOY_MIN_EQUIPMENT_PEACE_FACTOR = 0.98       -- Требуемы�
 NDefines.NAI.DEPLOY_MIN_TRAINING_WAR_FACTOR = 1       -- Требуемый процент обучения (1.0 = 100%) для развертывания подразделения ИИ в военное время
 NDefines.NAI.DEPLOY_MIN_EQUIPMENT_WAR_FACTOR = 0.9         -- Требуемый процент снаряжения (1.0 = 100%) для развертывания подразделения ИИ в военное время
 
-NDefines.NMilitary.AI_BATTALION_BUILD_ORDER = { 	1,   4,   7,   10,   13,
-													2,   5,   8,  11,   14,
-													3,  6,  9,  12,  15,
-													16,  17,  18,  19,  20,
-													21,  22,  23,  24,  25} 
+NDefines.NMilitary.AI_BATTALION_BUILD_ORDER = { 	1,  2,  3,  4,  5,
+													6,  7,  8,  9, 10,
+													11, 12, 13, 14, 15,
+													16, 17, 18, 19, 20,
+													21, 22, 23, 24, 25} 
 		
 NDefines.NProduction.MILITARY_FACTORY_COHERENCY_BONUS = 15
 
@@ -357,7 +357,7 @@ NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_TRUCK_DAMAGE_FACTOR = 0.2 -- урон п
 
 NDefines.NAir.MIN_PLANE_COUNT_PARADROP = 500
 NDefines.NAir.BASE_UNIT_WEIGHT_IN_TRANSPORT_PLANES = 500
-
+NDefines.NCountry.AIR_SUPPLY_CONVERSION_SCALE = 0.05				--скейл саплай дропа с транспортников
 
 
 NDefines.NProject.RECRUIT_SCIENTIST_COST = {						-- Количество политических очков (pp) для найма ученого в зависимости от доступных ученых
