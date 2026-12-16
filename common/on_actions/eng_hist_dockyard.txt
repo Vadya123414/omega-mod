@@ -29,12 +29,6 @@ on_actions = {
                         level = 1
                     }
                 }
-                136 = {
-                    remove_building = {
-                        type = dockyard
-                        level = 2
-                    }
-                }
             }
         }
         effect = {

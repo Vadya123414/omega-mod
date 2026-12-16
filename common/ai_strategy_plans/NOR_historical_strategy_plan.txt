@@ -26,8 +26,8 @@ NOR_historical_plan = {
 	}
 
 	ai_national_focuses = {
-		NOR_the_royal_norwegian_navy
-		NOR_convert_merchant_ships
+		#NOR_the_royal_norwegian_navy
+		#NOR_convert_merchant_ships
 
 
 		NOR_the_kings_no

@@ -21,7 +21,7 @@ autonomy_state = {
 	
 	modifier = {
 		lend_lease_tension_with_overlord = -0.50
-
+		factory_energy_consumption = -1
 		autonomy_manpower_share = 0.9
 		can_master_build_for_us = 1
 		extra_trade_to_overlord_factor = 1.0
@@ -48,7 +48,7 @@ autonomy_state = {
 	}
 	
 	can_take_level = {
-			original_tag = RNG		
+		original_tag = RNG		
 	}
 
 	can_lose_level = {

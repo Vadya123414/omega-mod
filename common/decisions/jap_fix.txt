@@ -1,0 +1,30 @@
+political_actions = {
+    JAP_fix_national_defense = {
+        icon = GFX_decision_SWI_swiss_military_tradition_campaign
+        priority = 7000
+
+        allowed = { original_tag = JAP }
+
+        activation = { always = no }
+
+        days_mission_timeout = 1
+		available = {
+			hidden_trigger = { always = no }
+		}
+        cancel_trigger = {
+            always = no
+        }
+		visible = {
+			
+		}
+        selectable_mission = no
+        is_good = yes
+
+        timeout_effect = {
+            swap_ideas = {
+                remove_idea = partial_economic_mobilisation
+                add_idea = national_defense_state
+            }
+        }
+    }
+}

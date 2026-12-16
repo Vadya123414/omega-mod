@@ -185,7 +185,7 @@ BOTS = {
             }
                 complete_effect = {
                     set_grand_doctrine = new_operational_integrity 
-                    set_grand_doctrine = superior_firepower
+                    set_grand_doctrine = mass_assault
                     set_grand_doctrine = new_convoy_raiding
                     set_sub_doctrine = capital_hunters
                     set_sub_doctrine = torpedo_primacy
@@ -206,7 +206,7 @@ BOTS = {
 
                         }
     }
-        set_grand_doctrine_36_partisan= {
+    set_grand_doctrine_36_partisan= {
 
     fire_only_once = yes
 
@@ -292,7 +292,65 @@ set_sub_doctrine_38_partisan = {
                             }
                         }
     }
-          set_grand_doctrine_JAP_GER = {
+    set_sub_doctrine_last_stand = {
+
+    fire_only_once = yes
+
+     ai_will_do = {base = 1000}
+
+            icon = oppression
+
+            available = {
+                                NOT = {
+                                    or = {
+                                    original_tag = INS
+                                    original_tag = SOV
+                                    original_tag = ENG
+                                    original_tag = CHI
+                                     original_tag = USA
+                                    }
+                                }
+                            OR = {
+                                has_defensive_war = yes
+                                AND = {
+                                    surrender_progress > 0.1
+                                    has_war_support > 0.5
+                                }                
+                            }            
+                is_ai = yes
+                has_civil_war = no
+                or = {
+                    original_tag = HOL
+                    original_tag = BEL
+                    original_tag = GRE
+                    original_tag = EST
+                    original_tag = LIT
+                    original_tag = LAT
+                    original_tag = DEN
+                    original_tag = SWE
+                    original_tag = HUN
+                    original_tag = BUL
+                    original_tag = AST
+                    original_tag = SAF
+                    original_tag = CAN
+                    original_tag = IRQ
+                    original_tag = MON
+                }
+            }
+            visible = {
+                is_ai = yes
+            }
+                complete_effect = {
+                     set_sub_doctrine = last_stand
+                                add_mastery = {
+                                amount = 150
+                                track = operations
+                            }
+                        }
+    }
+    
+
+    set_grand_doctrine_JAP_GER = {
 
     fire_only_once = yes
 
@@ -997,8 +1055,16 @@ set_spec_doctrine_40 = {
                 }
             }
 		visible = {
-                NOT = {original_tag = JAP}
-                NOT = {original_tag = CHI}
+                or = {
+                    NOT = {original_tag = JAP}
+                    NOT = {original_tag = CHI}
+                    NOT = {original_tag = NOR}
+                    NOT = {original_tag = FIN}
+                    NOT = {original_tag = EST}
+                    NOT = {original_tag = LIT}
+                    NOT = {original_tag = LAT}
+                    NOT = {original_tag = DEN}
+                }
                 is_ai = yes
 		}
         ai_will_do = {base = 100}

@@ -59,6 +59,8 @@ GRE_historical_plan = {
 		GRE_reviving_the_spartan_warrior_spirit
 		GRE_hellenic_armed_forces
 		GRE_the_hellenic_army
+		GRE_the_hellenic_air_force
+		GRE_the_hellenic_navy
 		GRE_the_backbone_of_our_army
 		GRE_a_legacy_of_war
 		GRE_new_weapons_old_tricks

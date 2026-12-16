@@ -202,7 +202,7 @@ NDefines.NAI.MAX_MISSION_PER_TASKFORCE = {  -- max mission region/taskforce rati
 	0, -- HOLD (consumes fuel HOLD_MISSION_MOVEMENT_COST fuel while moving)
 	1.5, -- PATROL
 	6, -- STRIKE FORCE
-	1.5, -- CONVOY RAIDING
+	100, -- CONVOY RAIDING
 	1, -- CONVOY ESCORT
 	2, -- MINES PLANTING
 	2, -- MINES SWEEPING
@@ -332,11 +332,11 @@ NDefines.NAI.DEPLOY_MIN_EQUIPMENT_PEACE_FACTOR = 0.98       -- Требуемы�
 NDefines.NAI.DEPLOY_MIN_TRAINING_WAR_FACTOR = 1       -- Требуемый процент обучения (1.0 = 100%) для развертывания подразделения ИИ в военное время
 NDefines.NAI.DEPLOY_MIN_EQUIPMENT_WAR_FACTOR = 0.9         -- Требуемый процент снаряжения (1.0 = 100%) для развертывания подразделения ИИ в военное время
 
-NDefines.NMilitary.AI_BATTALION_BUILD_ORDER = { 	1,   4,   7,   10,   13,
-													2,   5,   8,  11,   14,
-													3,  6,  9,  12,  15,
-													16,  17,  18,  19,  20,
-													21,  22,  23,  24,  25} 
+NDefines.NMilitary.AI_BATTALION_BUILD_ORDER = { 	1,  2,  3,  4,  5,
+													6,  7,  8,  9, 10,
+													11, 12, 13, 14, 15,
+													16, 17, 18, 19, 20,
+													21, 22, 23, 24, 25} 
 		
 NDefines.NProduction.MILITARY_FACTORY_COHERENCY_BONUS = 15
 
@@ -357,7 +357,7 @@ NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_TRUCK_DAMAGE_FACTOR = 0.2 -- урон п
 
 NDefines.NAir.MIN_PLANE_COUNT_PARADROP = 500
 NDefines.NAir.BASE_UNIT_WEIGHT_IN_TRANSPORT_PLANES = 500
-
+NDefines.NCountry.AIR_SUPPLY_CONVERSION_SCALE = 0.05				--скейл саплай дропа с транспортников
 
 
 NDefines.NProject.RECRUIT_SCIENTIST_COST = {						-- Количество политических очков (pp) для найма ученого в зависимости от доступных ученых
