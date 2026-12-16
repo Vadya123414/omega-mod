@@ -31,6 +31,7 @@ COG_historical_plan = {
 		# Keep in mind that the years denoted will be wildly inaccurate due to the ASAP focuses
 
 		## THINGS TO DO ASAP ##
+		CONGO_expanded_rubber_plantations # 70
 		COG_kasa_vubus_first_cabinet # 35
 		COG_national_insitute_of_agronomic_study # 70
 		COG_congo_and_the_war_in_europe # 35
@@ -97,7 +98,6 @@ COG_historical_plan = {
 		CONGO_research_grants
 		CONGO_jungle_industry # 70
 		CONGO_ruanda_urundi # 70
-		CONGO_expanded_rubber_plantations # 70
 		CONGO_rubber_plantations # 70
 
 		#1940 

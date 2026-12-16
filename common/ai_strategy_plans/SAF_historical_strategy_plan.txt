@@ -61,6 +61,9 @@ SAF_historical = {
 		SAF_native_laws_amendment_act
 		SAF_voortrekker_monument
 		SAF_work_for_all_poor
+		SAF_outlaw_strikes
+		SAF_secure_interests_in_africa
+		SAF_slot
 		SAF_special_service_battalion
 		SAF_improve_the_three_oh_three
 		SAF__south_african_military_college

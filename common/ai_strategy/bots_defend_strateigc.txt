@@ -1,0 +1,268 @@
+NZL_defend = {
+	allowed = {
+			original_tag = NZL
+	}
+
+	enable = {
+        always = yes
+	}
+
+    abort = {
+        has_capitulated = yes
+    }
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = NZL
+		value = 2000
+	}
+
+    ai_strategy = {
+		type = put_unit_buffers
+        
+	ratio = 1
+
+	order_id = 1
+
+	states = {
+		1079
+		284
+		1080
+		723
+		1081
+		338
+		123
+		122
+	}
+	subtract_invasions_from_need = yes
+	subtract_fronts_from_need = yes
+        id = NZL
+		value = 2000
+	}
+
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}
+AST_defend = {
+	allowed = {
+			original_tag = AST
+	}
+
+	enable = {
+        always = yes
+	}
+    abort = {
+        has_capitulated = yes
+    }
+    ai_strategy = {
+		type = put_unit_buffers
+        
+	ratio = 1
+
+	order_id = 1
+
+	states = {
+		521
+		285
+		517
+		519
+		1081
+		338
+		123
+		122
+	}
+	subtract_invasions_from_need = yes
+	subtract_fronts_from_need = yes
+        id = AST
+		value = 2000
+	}
+
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = AST
+		value = 2000
+	}
+
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}
+PHI_defend = {
+	allowed = {
+			original_tag = PHI
+	}
+
+	enable = {
+        always = yes
+	}
+    abort = {
+        has_capitulated = yes
+    }
+    ai_strategy = {
+		type = put_unit_buffers
+        
+	ratio = 1
+
+	order_id = 1
+
+	states = {
+		623
+		1027
+		327
+	}
+	subtract_invasions_from_need = yes
+	subtract_fronts_from_need = yes
+        id = PHI
+		value = 2000
+	}
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = PHI
+		value = 2000
+	}
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+} 
+BRM_defend = {
+	allowed = {
+			original_tag = BRM
+	}
+
+	enable = {
+        always = yes
+	}
+    abort = {
+        has_capitulated = yes
+    }
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = BRM
+		value = 2000
+	}
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}
+MAL_defend = {
+	allowed = {
+			original_tag = MAL
+	}
+
+	enable = {
+        always = yes
+	}
+    abort = {
+        has_capitulated = yes
+    }
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = MAL
+		value = 2000
+	}
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}    
+POL_defend = {
+	allowed = {
+			original_tag = POL
+	}
+
+	enable = {
+        always = yes
+	}
+    abort = {
+        has_capitulated = yes
+    }
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = POL
+		value = 2000
+	}
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}
+NOR_defend = {
+	allowed = {
+			original_tag = NOR
+	}
+    abort = {
+        has_capitulated = yes
+    }
+	enable = {
+        always = yes
+	}
+
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = NOR
+		value = 2000
+	}
+    ai_strategy = {
+		type = front_control
+
+		strategic_region = 11 
+		strategic_region = 192
+		strategic_region = 10
+        strategic_region = 191
+        strategic_region = 276
+        strategic_region = 277
+
+		ratio = 1
+
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+        manual_attack = no
+	}
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}
+SWI_defend = {
+	allowed = {
+			original_tag = SWI
+	}
+
+	enable = {
+        always = yes
+	}
+    abort = {
+        has_capitulated = yes
+    }
+	ai_strategy = {
+		type = force_defend_ally_borders
+        id = SWI
+		value = 2000
+	}
+	ai_strategy = {
+		type = front_control
+
+		strategic_region = 21 
+		strategic_region = 7
+		strategic_region = 19
+        strategic_region = 20
+
+		ratio = 1
+
+		priority = 100
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+        manual_attack = no
+	}
+	ai_strategy = {
+		type = invade
+		value = -100
+	}
+}

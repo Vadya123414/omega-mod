@@ -43,14 +43,6 @@ infantry_CHI = {
 		}
 		
 		target_template = {
-			
-			support = {
-				artillery = 1
-			}
-			
-			regimental_support = {
-				fire_support = 3
-			}
 			regiments = {
 				infantry = 9
 			}

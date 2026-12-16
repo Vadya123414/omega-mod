@@ -38,21 +38,21 @@ infantry_generic = {
 		replace_with = infantry_mid
 		target_min_match = 0.9
 	}
-		infantry_late= {
+	infantry_late= {
 	
-	upgrade_prio = {
-		base = 10
+		upgrade_prio = {
+			base = 10
 
-		modifier = {
-			factor = 0
-			or = {
-				not = {has_idea = all_adults_serve}
-				not = {has_idea = scraping_the_barrel}
-				not = {has_idea = service_by_requirement}
+			modifier = {
+				factor = 0
+				or = {
+					not = {has_idea = all_adults_serve}
+					not = {has_idea = scraping_the_barrel}
+					not = {has_idea = service_by_requirement}
+				}
+				
 			}
-			
 		}
-	}
 		
 		target_template = {
 			
@@ -68,7 +68,9 @@ infantry_generic = {
 			}
 			
 			regiments = {
-				infantry = 15
+				infantry = 9
+				artillery_brigade = 4
+				anti_air_brigade = 2
 			}
 		}
 	}
@@ -119,8 +121,8 @@ rangers_generic = {
 
 			regiments = {
 				ranger_battalion = 9
-				artillery_brigade = 3
-				anti_air_brigade = 3
+				artillery_brigade = 4
+				anti_air_brigade = 2
 			}
 
 			}

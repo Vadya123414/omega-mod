@@ -140,7 +140,10 @@ IRQ_historical_plan = {
 	}
 
 	ideas = {
-
+		IRQ_taha_al_hashemi = 45
+		IRQ_jafar_al_timman = 35
+		IRQ_jamil_al_midfai = 25
+		IRQ_nairn_transport_company = 2
 	}
 
 	# Keep small, as it is used as a factor for some things (such as research needs)
