@@ -30,7 +30,12 @@ state={
 		}
 		add_core_of = SOV
 		add_core_of = AZR
-
+		
+		1936.1.1.13 = {
+			buildings = {
+				air_base = 10
+			}
+		}
 	}
 
 	provinces={

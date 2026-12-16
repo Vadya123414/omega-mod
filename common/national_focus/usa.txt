@@ -5187,6 +5187,10 @@ focus_tree = {
 			}
 		}
 
+		allow_branch = {
+			NOT = {has_country_flag = VUP_ColdWar_scenario}
+		}
+
 		available = {
 
 		}

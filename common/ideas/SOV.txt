@@ -1119,6 +1119,9 @@ ideas = {
 				mobilization_speed = 0.50
 				minimum_training_level = -0.1
 				training_time_factor = -0.1
+				army_retreat_speed_factor = 0.15
+				supply_consumption_factor = -0.15
+				tactic_delay_preferred_weight_factor = 0.25
 			}
 		}
 

@@ -28,6 +28,12 @@ state={
 				arms_factory = 7
 			}
 		}
+		
+		1936.1.1.13 = {
+			buildings = {
+				air_base = 10
+			}
+		}
 	}
 
 	provinces={

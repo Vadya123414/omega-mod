@@ -19,6 +19,11 @@ state={
 		victory_points = {
 			11351 1
 		}
+		1936.1.1.13 = {
+			buildings = {
+				air_base = 10
+			}
+		}
 	}
 
 	provinces={

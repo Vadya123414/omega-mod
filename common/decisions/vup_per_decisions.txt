@@ -96,15 +96,6 @@ PER_annex = {
         	    annex_country = { target = SAU transfer_troops = no }
         	    annex_country = { target = SWI transfer_troops = no }
 
-        	    transfer_state = 273
-        	    transfer_state = 552
-        	    transfer_state = 767
-        	    transfer_state = 775
-        	    transfer_state = 515
-        	    transfer_state = 514
-        	    transfer_state = 782
-        	    transfer_state = 786
-
         	    every_owned_state = {
         	        limit = {
         	            NOT = { is_core_of = COL }

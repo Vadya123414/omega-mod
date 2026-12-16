@@ -21,7 +21,7 @@ on_actions = {
 				every_country = {
 					add_timed_idea = {
 						idea = global_war_justification_delay
-						days = 365
+						days = 730
 					}
 				}
 				USA = {
@@ -73,6 +73,17 @@ on_actions = {
 					reduce_focus_completion_cost = {
 						focus = { GER_reintegrate_luxemburg_and_alsace_lorraine }
 						cost = 35
+					}
+				}
+			}
+			SOV = {
+				if = {
+					limit = {
+						has_country_flag = VUP_Hist_version
+					}
+					reduce_focus_completion_cost = {
+						focus = { SOV_desperate_measures }
+						cost = 28
 					}
 				}
 			}

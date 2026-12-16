@@ -1,5 +1,5 @@
 --Оптимизация
-NDefines.NGame.GAME_SPEED_SECONDS = { 1000.0, 0.19, 0.12, 0.07, 0.0 }; -- СКОРОСТЬ 4 РАВНА 0.1 В ВАНИЛЛЕ  Игровые скорости для каждого уровня. Должно быть 5 записей, последняя — 0 для неограниченной скорости.]
+NDefines.NGame.GAME_SPEED_SECONDS = { 1000.0, 0.23, 0.14, 0.07, 0.0 }; -- СКОРОСТЬ 4 РАВНА 0.1 В ВАНИЛЛЕ  Игровые скорости для каждого уровня. Должно быть 5 записей, последняя — 0 для неограниченной скорости.]
 NDefines.NGame.LAG_DAYS_FOR_LOWER_SPEED = 60;
 NDefines.NGame.LAG_DAYS_FOR_PAUSE = 100;
 NDefines_Graphics.NGraphics.CAPITAL_ICON_CUTOFF = 800						-- 1100 

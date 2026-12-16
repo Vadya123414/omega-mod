@@ -738,8 +738,8 @@ scripted_gui = {
 			}
 			observer_click = {
 				owner = {
-					save_global_event_target_as = hosttool_target news_event = { id = news.4004 }
-					HTO = { change_tag_from = PREV }	# HTO never exists, so the player becomes an observer
+					save_global_event_target_as = hosttool_target news_event = { id = news.4004 }				
+					set_temp_variable = { ROOT.marks = this}	var:marks = { news_event = { id = news.4004 } }	DDR = {change_tag_from =var:marks}			
 				}
 			}
 			# MP fix: a player who left can stay "attached" to his country, so the AI never takes over.
@@ -1838,7 +1838,6 @@ scripted_gui = {
 						value=state
 						var:state = {
 							PREV = { transfer_state = PREV }
-							add_core_of = PREV
 						}
 					}
 				}

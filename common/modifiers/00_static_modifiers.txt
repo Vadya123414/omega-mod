@@ -169,6 +169,14 @@ proxi_voina = {
 	local_org_regain = -0.1
 }
 
+hist_gran_1941 = {
+	air_cas_present_factor = -0.5
+	army_attack_factor = -0.4
+	army_speed_factor = -0.4
+	ground_attack_factor = -0.5
+	local_org_regain = -0.1
+}
+
 night = { # On province. Multiplied by amount of darkness.
 	air_bombing_targetting = -0.5
 	carrier_traffic = -1.0

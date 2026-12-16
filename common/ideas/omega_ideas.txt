@@ -17,33 +17,6 @@ ideas = {
 				special_project_speed_factor = 0.5
 			}
 		}
-		VUP_vintovka= {
-			allowed = {
-				always = yes
-			}
-			allowed_civil_war = {
-				always = yes
-			}
-			cancel = {
-				has_war = yes
-			}
-			removal_cost = -1
-			
-			equipment_bonus = {
-				infantry_equipment = {
-					build_cost_ic = 0.75
-					instant = yes
-				}
-				artillery = {
-					build_cost_ic = 0.145
-					instant = yes
-				}
-				anti_air_equipment = {
-					build_cost_ic = 0.001
-					instant = yes
-				}
-			}
-		}
 	}
 	country = {
 
@@ -57,7 +30,7 @@ ideas = {
 			removal_cost = -1
 
 			modifier = {
-				justify_war_goal_time = 2.0
+				justify_war_goal_time = 5.0
 			}
 		}
 
@@ -109,9 +82,6 @@ ideas = {
 				air_agility_factor = 0.10
 				air_attack_factor = 0.1
 				air_accidents_factor = -0.20
-				army_org_factor = 0.05
-	    		army_attack_factor = 0.1
-				planning_speed = 0.15
 				out_of_supply_factor = -0.15
 				army_speed_factor = 0.05
 				dig_in_speed_factor = 0.1
@@ -119,22 +89,6 @@ ideas = {
 				enemy_army_bonus_air_superiority_factor = -0.15
 			}
 		}
-
-		debaf_pexa_ideas = {
-		    allowed = {
-	            always = no
-	        }
-			
-	        removal_cost = -1
-
-	        picture = ETH_conservative_high_command
-		
-		    modifier = {
-
-		      army_infantry_defence_factor = -0.15
-			  
-            }
-	    }
 
 		no_farm_gen = {	
 			picture = CHI_protracted_warfare

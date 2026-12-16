@@ -205,9 +205,6 @@ if = {
 			idea = zakup_no
 			days = 1095
 		}
-		every_country = {
-			add_ideas = VUP_vintovka
-		}
 		29 = {
 		add_dynamic_modifier = { modifier = FRA_fabriki days = 1322 }
 		}
@@ -363,7 +360,7 @@ if = {
 	}
 
 	add_named_threat = {
-    	threat = 60
+    	threat = 30
     	name = my_custom_threat_loc
 	}
 
@@ -746,13 +743,6 @@ if = {
             level = 3
         }
     }
-	392 = {
-		add_building_construction = {
-			type = arms_factory
-			level = 20
-			instant_build = yes
-		}
-	}
 	671 = {
 		add_building_construction = {
 			type = arms_factory
@@ -908,6 +898,102 @@ if = {
 			level = 2
 		}
 	}
+	528 = {
+		remove_building = {
+			type = industrial_complex
+			level = 3
+		}
+	}
+	378 = {
+            remove_building = {
+            type = arms_factory
+            level = 2
+        }
+    }
+	378 = {
+            remove_building = {
+            type = dockyard
+            level = 10
+        }
+    }
+	358 = {
+            remove_building = {
+            type = dockyard
+            level = 8
+        }
+    }
+	131 = {
+            remove_building = {
+            type = dockyard
+            level = 5
+        }
+    }
+	133 = {
+            remove_building = {
+            type = dockyard
+            level = 5
+        }
+    }
+	121 = {
+            remove_building = {
+            type = dockyard
+            level = 1
+        }
+    }
+	136 = {
+            remove_building = {
+            type = dockyard
+            level = 2
+        }
+    }
+	358 = {
+            remove_building = {
+            type = arms_factory
+            level = 2
+        }
+    }
+	357 = {
+            remove_building = {
+            type = arms_factory
+            level = 1
+        }
+    }
+	282 = {
+            remove_building = {
+            type = arms_factory
+            level = 7
+        }
+    }
+	282 = {
+            remove_building = {
+            type = dockyard
+            level = 7
+        }
+    }
+	531 = {
+            remove_building = {
+            type = dockyard
+            level = 7
+        }
+    }
+	531 = {
+            remove_building = {
+            type = arms_factory
+            level = 6
+        }
+    }
+	528 = {
+            remove_building = {
+            type = dockyard
+            level = 4
+        }
+    }
+	528 = {
+            remove_building = {
+            type = arms_factory
+            level = 1
+        }
+    }
 
 	add_political_power = 1199
 	add_command_power = 100
@@ -1031,6 +1117,103 @@ if = {
 		project = sp:sp_land_military_engineering_vehicles
 		scientist = USA_john_walter_christie
 		state = 393
+	}
+
+	SOV = {
+		complete_special_project = {
+			project = sp:sp_nuclear_reactor
+			scientist = SOV_igor_kurchatov
+			state = 219
+		}
+		complete_special_project = {
+			project = sp:sp_commercial_nuclear_reactor
+			scientist = SOV_igor_kurchatov
+			state = 202
+		}
+		complete_special_project = {
+			project = sp:sp_nuclear_engines
+			scientist = SOV_igor_kurchatov
+			state = 195
+		}
+		complete_special_project = {
+			project = sp:sp_nuclear_bomb
+			scientist = SOV_igor_kurchatov
+			state = 195
+		}
+		complete_special_project = {
+			project = sp:sp_thermo_nuclear_bomb
+			scientist = SOV_igor_kurchatov
+			state = 195
+		}
+		complete_special_project = {
+			project = sp:sp_nuclear_warheads
+			scientist = SOV_igor_kurchatov
+			state = 195
+		}
+	}
+
+	ENG = {
+		complete_special_project = {
+			project = sp:sp_nuclear_reactor
+			scientist = ENG_james_chadwick
+			state = 126
+		}
+		complete_special_project = {
+			project = sp:sp_commercial_nuclear_reactor
+			scientist = ENG_james_chadwick
+			state = 338
+		}
+		complete_special_project = {
+			project = sp:sp_nuclear_engines
+			scientist = ENG_james_chadwick
+			state = 132
+		}
+		complete_special_project = {
+			project = sp:sp_nuclear_bomb
+			scientist = ENG_james_chadwick
+			state = 132
+		}
+		complete_special_project = {
+			project = sp:sp_thermo_nuclear_bomb
+			scientist = ENG_james_chadwick
+			state = 132
+		}
+		complete_special_project = {
+			project = sp:sp_nuclear_warheads
+			scientist = ENG_james_chadwick
+			state = 132
+		}
+	}
+
+	complete_special_project = {
+		project = sp:sp_nuclear_reactor
+		scientist = USA_robert_oppenheimer
+		state = 395
+	}
+	complete_special_project = {
+		project = sp:sp_commercial_nuclear_reactor
+		scientist = USA_robert_oppenheimer
+		state = 393
+	}
+	complete_special_project = {
+		project = sp:sp_nuclear_engines
+		scientist = USA_robert_oppenheimer
+		state = 362
+	}
+	complete_special_project = {
+		project = sp:sp_nuclear_bomb
+		scientist = USA_robert_oppenheimer
+		state = 362
+	}
+	complete_special_project = {
+		project = sp:sp_thermo_nuclear_bomb
+		scientist = USA_robert_oppenheimer
+		state = 362
+	}
+	complete_special_project = {
+		project = sp:sp_nuclear_warheads
+		scientist = USA_robert_oppenheimer
+		state = 362
 	}
 
 	set_technology = {

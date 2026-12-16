@@ -130,3 +130,14 @@ proxi_voina = {
 	ground_attack_factor = -0.75
 	local_org_regain = -0.1
 }
+
+hist_gran_1941 = {
+	attacker_modifier = yes
+	icon = GFX_modifiers_generic_military_plans
+	
+	air_cas_present_factor = -0.5
+	army_attack_factor = -0.4
+	army_speed_factor = -0.4
+	ground_attack_factor = -0.5
+	local_org_regain = -0.1
+}

@@ -1426,8 +1426,7 @@ focus_tree = {
 		relative_position_id = SOV_finish_the_five_year_plan
 		cost = 1
 
-		mutually_exclusive = { focus = SOV_foreign_experts }
-
+		
 		available = {
 
 		}
@@ -1454,7 +1453,6 @@ focus_tree = {
 		relative_position_id = SOV_national_specialists
 		cost = 5
 
-		mutually_exclusive = { focus = SOV_national_specialists }
 
 		available = {
 
@@ -2147,7 +2145,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SOV_transpolar_flights
-		cost = 10
+		cost = 5
 
 		available = {
 			any_owned_state = {
@@ -2446,7 +2444,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_women_in_aviation
-		cost = 10
+		cost = 5
 
 		available = {
 			any_enemy_country = {
@@ -2564,7 +2562,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_expand_the_aircraft_industry
-		cost = 10
+		cost = 5
 
 		available = {
 
@@ -6397,6 +6395,84 @@ focus_tree = {
 				days = 365
 			}
 
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = VUP_Hist_version
+					}
+					195 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					244 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					264 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					248 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					247 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					219 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					253 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					254 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					223 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					258 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					260 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					265 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					217 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					236 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					237 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					232 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					821 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					828 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					827 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					233 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					826 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					231 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+					137 = {
+						add_dynamic_modifier = { modifier = hist_gran_1941 days = 400 }
+					}
+				}
+				
+			}
+
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			custom_effect_tooltip = SOV_desperate_measures_decisions_unlocked_tt
@@ -6799,7 +6875,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = SOV_military_reorganization
-		cost = 10
+		cost = 5
 
 		mutually_exclusive = { focus = SOV_keep_commissars_organization focus = SOV_adjoined_battle_priests }
 
