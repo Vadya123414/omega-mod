@@ -539,18 +539,18 @@ add_ideas = {
 	#1936
 	#complete_national_focus = ITA_ethiopian_war_logistics_bba #35
 	complete_national_focus = ITA_italian_highways_bba #35
-	complete_national_focus = ITA_servizio_informazione_militare
-	complete_national_focus = ITA_triumph_in_africa_bba
+	complete_national_focus = ITA_the_italian_republic
+	complete_national_focus = ITA_italian_socialism
 	complete_national_focus = ITA_ministry_of_italian_africa #35
 	complete_national_focus = ITA_foreign_affairs #35
-	unlock_national_focus = ITA_the_new_emperor_of_ethiopia #35
-	unlock_national_focus = ITA_devaluate_the_lire #35
-	unlock_national_focus = ITA_topple_amhara_rulers #35
+	complete_national_focus = ITA_empower_the_unions
+	complete_national_focus = ITA_production_lines
+	complete_national_focus = ITA_the_republics_leadership
 	
 	#1937
-	unlock_national_focus = ITA_corpo_di_truppe_volontarie #35
+	unlock_national_focus = ITA_unite_the_opposition
 	complete_national_focus = ITA_army_primacy_bba #35
-	complete_national_focus = ITA_culto_del_duce
+	unlock_national_focus = ITA_the_southern_farmlands
 	complete_national_focus = ITA_fiocchi_munizioni #35
 	complete_national_focus = ITA_naval_power_projection #35
 	complete_national_focus = ITA_air_innovations_bba #35
@@ -561,17 +561,17 @@ add_ideas = {
 	#1938
 	complete_national_focus = ITA_steel_industry_in_terni
 	complete_national_focus = ITA_citta_dell_aria
-	complete_national_focus = ITA_the_man_of_providence #35
-	complete_national_focus = ITA_security_militias #35
+	complete_national_focus = ITA_liberate_gramsci
+	unlock_national_focus = ITA_defy_the_duce
 	complete_national_focus = ITA_railway_innovations
 	unlock_national_focus = ITA_expand_foggia_farm_fields
 
 	#1939
-	unlock_national_focus = ITA_potential_allies_in_the_balkans #35
+	complete_national_focus = ITA_bring_back_exiled_intellectuals
 	complete_national_focus = ITA_develop_eritrea #35
 	complete_national_focus = ITA_industria_della_gomma_sintetica #35
-	unlock_national_focus = ITA_albanian_occupation #35 #Apr 1939
-	complete_national_focus = ITA_pact_of_steel #35 #May 39
+	complete_national_focus = ITA_social_stability
+	complete_national_focus = ITA_common_ground
 	complete_national_focus = ITA_expand_naval_facilities #35
 	complete_national_focus = ITA_stockpile_fuel #35
 

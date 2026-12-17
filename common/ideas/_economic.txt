@@ -273,36 +273,6 @@ ideas = {
    			}
 		}
 
-		SOV_war_economy_lar = {
-		level = 7
-			picture = SOV_third_five_year_plan_military
-
-			allowed = {
-				always = no
-			}
-			allowed_to_remove = {
-				
-			}
-
-			removal_cost = -1
-
-			modifier = {
-				max_fuel_factor = 0.15
-				consumer_goods_expected_value = 0.15	
-				conscription = 0.005
-				production_speed_arms_factory_factor = 0.3
-				production_speed_industrial_complex_factor = 0.1
-				conversion_cost_civ_to_mil_factor= -0.3
-				conversion_cost_mil_to_civ_factor = -0.3
-				factory_energy_consumption = 0.30
-			}
-
-			cancel_if_invalid = no
-
-			ai_will_do = {
-   				factor = 0
-   			}
-		}
 		partial_economic_mobilisation = {
 
 			available = {
@@ -770,7 +740,36 @@ ideas = {
 
 			cancel_if_invalid = no
 		}
+		SOV_war_economy_lar = {
+		level = 7
+			picture = SOV_third_five_year_plan_military
 
+			allowed = {
+				always = no
+			}
+			allowed_to_remove = {
+				
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				max_fuel_factor = 0.15
+				consumer_goods_expected_value = 0.15	
+				conscription = 0.005
+				production_speed_arms_factory_factor = 0.3
+				production_speed_industrial_complex_factor = 0.1
+				conversion_cost_civ_to_mil_factor= -0.3
+				conversion_cost_mil_to_civ_factor = -0.3
+				factory_energy_consumption = 0.30
+			}
+
+			cancel_if_invalid = no
+
+			ai_will_do = {
+   				factor = 0
+   			}
+		}
 		totaler_krieg_economy = {
 
 			visible = {

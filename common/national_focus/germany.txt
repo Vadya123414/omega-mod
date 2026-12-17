@@ -31,6 +31,14 @@ focus_tree = {
 			add = 10
 			tag = GER
 		}
+		modifier = {
+			add = 10
+			tag = WGR
+		}
+		modifier = {
+			add = 10
+			tag = DDR
+		}
 	}
 
 	initial_show_position = {
