@@ -104,15 +104,15 @@ set_stability = 0.7
 
 1939.1.1 = {
 	complete_national_focus = GER_develop_modern_maneuver_warfare
-	complete_national_focus = GER_the_prussian_legacy
+	complete_national_focus = GER_build_the_rur_dam
+	complete_national_focus = GER_currency_reforms
+	complete_national_focus = GER_housing_developments
+	complete_national_focus = GER_lower_taxes
 	complete_national_focus = GER_construct_the_reichsautobahn
 	complete_national_focus = GER_kdf_wagen_factories
 	complete_national_focus = GER_expanding_the_luftwaffe
 	complete_national_focus = GER_aeronautical_research_institute
-	complete_national_focus = GER_concentrated_armament_program
-	complete_national_focus = GER_panzer_troops_school
 	complete_national_focus = GER_reorganize_the_wehrmacht
-	complete_national_focus = GER_advanced_panzer_research
 	complete_national_focus = GER_bribe_senior_officers
 	complete_national_focus = GER_prioritize_economic_growth
 	complete_national_focus = GER_rally_the_nation
@@ -126,54 +126,13 @@ set_stability = 0.7
 	complete_national_focus = GER_the_monarchy_compromise_ww
 	complete_national_focus = GER_monarchist_sentiment
 
-	
-
-	remove_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
-	add_dynamic_modifier = { modifier = GER_recovering_economy_modifier }
-			set_variable = { #Reset CG to 0 so that you don't suffer doubly when paying back the MEFO Bills
-				GER_industrial_consumer_goods_factor = 0
-			}
-
-		custom_effect_tooltip = generic_skip_one_line_tt
-		
-		custom_effect_tooltip = GER_replace_mefo_bills_with_recovering_economy_tt
-		add_to_variable = {
-			GER_mefo_bills_civilian_intel_to_others = 0.25
-			tooltip = civilian_intel_to_others_tt
-		}
-		add_to_variable = {
-			GER_mefo_bills_army_intel_to_others = 0.25
-			tooltip = army_intel_to_others_tt
-		}
-		add_to_variable = {
-			GER_mefo_bills_navy_intel_to_others = 0.25
-			tooltip = navy_intel_to_others_tt
-		}
-		add_to_variable = {
-			GER_mefo_bills_airforce_intel_to_others = 0.25
-			tooltip = airforce_intel_to_others_tt
-		}
-		add_to_variable = {
-			GER_industrial_production_speed_arms_factory_factor = -0.1
-			tooltip = production_speed_arms_factory_factor_tt
-		}
-		add_to_variable = {
-			GER_industrial_production_speed_dockyard_factor = -0.1
-			tooltip = production_speed_dockyard_factor_tt
-		}
-		add_to_variable = {
-			GER_industrial_industrial_capacity_factory = -0.1
-			tooltip = industrial_capacity_factory_tt
-		}
-		add_to_variable = {
-			GER_industrial_industrial_capacity_dockyard = -0.1
-			tooltip = industrial_capacity_dockyard_tt
-		}
-
-
 	add_political_power = 1197
 	add_command_power = 100
 	
+	remove_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
+	add_dynamic_modifier = { modifier = GER_recovering_economy_modifier }
+	set_variable = { GER_industrial_consumer_goods_factor = 0.4 }
+
 	#CONSUMER GOODS INCREASE AND PENALTIES VARIABLES
 set_variable = { GER_monthly_consumer_goods_start = 0.03 } #Starting amount of monthly increasing CG for MEFO Bills 
 set_variable = { GER_change_monthly_CG_vichy_france = 0.005 } #Changing monthly CG when capitulating FRance
@@ -187,7 +146,6 @@ set_variable = { GER_reduce_russian_CG_bonus = 0 } #Used to reduce Soviet Gold R
 #INDUSTRAY: MEFO Bills/Economy of Conquest/Recovering Economy/Wirtschaftswunder
 #REMINDER to always update the fake NS if these numbers are altered!
 set_variable = { GER_monthly_consumer_goods_increase = GER_monthly_consumer_goods_start } #Amount of increasing CG each month
-set_variable = { GER_industrial_consumer_goods_factor = 0.1 } #Used for MEFO Bills, Economy of Conquest and Recovering Economy and Wirtschaftswunder - must correspond with the Fake MEFO Bills NS for the 1936 Bookmark
 set_variable = { GER_industrial_civilian_intel_to_others = -25 }
 set_variable = { GER_industrial_army_intel_to_others = -25 }
 set_variable = { GER_industrial_navy_intel_to_others = -25 }
@@ -200,7 +158,7 @@ set_variable = { GER_industrial_production_lack_of_resource_penalty_factor = 0 }
 set_variable = { GER_industrial_conversion_cost_civ_to_mil_factor = 0 }
 set_variable = { GER_industrial_industry_air_damage_factor = 0 }
 set_variable = { GER_industrial_resource_trade_cost_bonus_per_factory = 0 }
-set_variable = { GER_industrial_production_speed_buildings_factor = 0 }
+set_variable = { GER_industrial_production_speed_buildings_factor = 0.05 }
 set_variable = { GER_industrial_research_speed_factor = 0 }
 set_variable = { GER_industrial_economy_cost_factor = 0 }
 set_variable = { GER_industrial_trade_laws_cost_factor = 0 }
@@ -212,7 +170,7 @@ set_variable = { GER_industrial_line_change_production_efficiency_factor = 0 }
 set_variable = { GER_industrial_equipment_conversion_speed = 0 }
 set_variable = { GER_industrial_consumer_goods_expected_value = 0 }
 set_variable = { GER_economic_crash_consumer_goods = 0.75 } #Amount of CGFF if the MEFO Bills gets canceled one way or another
-add_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
+
 
 #WUNDERWAFFEN
 set_variable = { GER_wunderwaffen_special_project_speed_factor = 0 }
@@ -386,10 +344,39 @@ set_variable = { GER_occupied_states_europe = 0 }
 set_variable = { GER_capitulated_major_countries = 0 }
 set_variable = { GER_num_of_occupied_states = 0 }
 
+		add_to_variable = {
+			GER_mefo_bills_civilian_intel_to_others = 0.25
+			tooltip = civilian_intel_to_others_tt
+		}
+		add_to_variable = {
+			GER_mefo_bills_army_intel_to_others = 0.25
+			tooltip = army_intel_to_others_tt
+		}
+		add_to_variable = {
+			GER_mefo_bills_navy_intel_to_others = 0.25
+			tooltip = navy_intel_to_others_tt
+		}
+		add_to_variable = {
+			GER_mefo_bills_airforce_intel_to_others = 0.25
+			tooltip = airforce_intel_to_others_tt
+		}
+		add_to_variable = {
+			GER_industrial_production_speed_arms_factory_factor = -0.1
+			tooltip = production_speed_arms_factory_factor_tt
+		}
+		add_to_variable = {
+			GER_industrial_production_speed_dockyard_factor = -0.1
+			tooltip = production_speed_dockyard_factor_tt
+		}
+		add_to_variable = {
+			GER_industrial_industrial_capacity_factory = -0.1
+			tooltip = industrial_capacity_factory_tt
+		}
+		add_to_variable = {
+			GER_industrial_industrial_capacity_dockyard = -0.1
+			tooltip = industrial_capacity_dockyard_tt
+		}
 
-
-	add_political_power = 1197
-	add_command_power = 100
 
 	set_technology = {
 		interwar_artillery = 1
@@ -430,10 +417,12 @@ set_variable = { GER_num_of_occupied_states = 0 }
 
 	}
 
+
+}
 set_grand_doctrine = new_mobile_warfare
 set_grand_doctrine = new_convoy_raiding
 set_grand_doctrine = new_battlefield_support
-}
+
 # Character Recruitment
 recruit_character = GER_wilhelm_pieck
 recruit_character = GER_konrad_adenauer

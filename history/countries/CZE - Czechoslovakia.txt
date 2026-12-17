@@ -1405,8 +1405,9 @@ if = {
 		complete_national_focus = CZE_opl_exercises
 		complete_national_focus = CZE_closer_ties_with_the_moderate_germany_parties
 		complete_national_focus = CZE_national_defense_act
-
+		complete_national_focus = CZE_anti_democratic_propaganda
 		complete_national_focus = CZE_car_and_oil_rationing
+		complete_national_focus = CZE_gottwald_faction
 		complete_national_focus = CZE_establish_the_fall_backlines
 		complete_national_focus = CZE_realign_the_church
 		complete_national_focus = CZE_grow_ckd_secondary_facilities
